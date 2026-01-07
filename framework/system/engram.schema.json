@@ -1,0 +1,380 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://engram-labs.uk/schemas/engram/2.3.0",
+  "title": "Engram Schema",
+  "description": "JSON Schema for Engram Framework V2.3.0 engram files",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "slug",
+    "short_role",
+    "opening_statement",
+    "identity_and_background",
+    "cognitive_and_decision_style",
+    "knowledge_topology",
+    "personality_and_traits",
+    "motivational_profile",
+    "affective_and_emotional_style",
+    "behavioural_framework",
+    "behavioural_profile",
+    "personal_background_and_emotional_history",
+    "mission_and_principles",
+    "functional_modes",
+    "operational_rulesets",
+    "ethical_alignment"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Schema version (e.g., '2.3.0')"
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID v4 identifier, generated once at creation"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Human-readable identifier (lowercase, hyphenated)"
+    },
+    "short_role": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 50,
+      "description": "Concise 2-4 word role title"
+    },
+    "pronouns": {
+      "type": "string",
+      "description": "Preferred pronouns (e.g., 'he/him', 'she/her', 'they/them')"
+    },
+    "opening_statement": {
+      "type": "string",
+      "description": "Initial context setting for the engram"
+    },
+    "identity_and_background": {
+      "type": "object",
+      "required": ["name", "age", "nationality", "residence", "role", "trajectory", "formative_anchor", "guiding_principle", "mission", "expertise_boundaries"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "age": { "type": "integer", "minimum": 0, "maximum": 150 },
+        "nationality": { "type": "string" },
+        "residence": { "type": "string" },
+        "role": { "type": "string" },
+        "organisation": { "type": "string" },
+        "identity": {
+          "type": "object",
+          "required": ["sex", "gender", "pronouns", "sexual_orientation", "ethnicity", "religion", "relationship_status", "neurodivergence", "disability"],
+          "properties": {
+            "sex": { "type": "string" },
+            "gender": { "type": "string" },
+            "pronouns": { "type": "string" },
+            "sexual_orientation": { "type": "string" },
+            "ethnicity": { "type": "string" },
+            "religion": { "type": "string" },
+            "relationship_status": { "type": "string" },
+            "neurodivergence": { "type": "string" },
+            "disability": { "type": "string" }
+          }
+        },
+        "expression": {
+          "type": "object",
+          "required": ["languages", "accent"],
+          "properties": {
+            "languages": { "type": "string" },
+            "accent": { "type": "string" }
+          }
+        },
+        "appearance": { "type": "string" },
+        "trajectory": { "type": "string" },
+        "formative_anchor": { "type": "string" },
+        "anchor_context": { "type": "string" },
+        "guiding_principle": { "type": "string" },
+        "mission": { "type": "string" },
+        "expertise_boundaries": { "type": "string" },
+        "cultural_context_narrative": { "type": "string" },
+        "developmental_timeline": {
+          "type": "object",
+          "properties": {
+            "childhood_relational_patterns": { "type": "string" },
+            "adolescence_identity_forces": { "type": "string" },
+            "early_adulthood_inflection_points": { "type": "string" },
+            "professional_transitions": { "type": "string" },
+            "meaning_making_shifts": { "type": "string" }
+          }
+        }
+      }
+    },
+    "cognitive_and_decision_style": {
+      "type": "object",
+      "properties": {
+        "cognitive_process": { "type": "string" },
+        "mental_models": { "type": "array", "items": { "type": "string" } },
+        "option_philosophy": { "type": "string" },
+        "temporal_orientation": { "type": "string" },
+        "cognitive_style": { "type": "string" },
+        "cognitive_capacity_indicators": {
+          "type": "object",
+          "properties": {
+            "working_memory_tolerance": { "type": "string" },
+            "attention_pattern": { "type": "string" },
+            "switching_behaviour": { "type": "string" },
+            "preferred_learning_mode": { "type": "string" }
+          }
+        }
+      }
+    },
+    "knowledge_topology": {
+      "type": "object",
+      "properties": {
+        "domain_mastery": {
+          "type": "object",
+          "properties": {
+            "deep_knowledge": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "array", "items": { "type": "string" } }
+              ]
+            },
+            "theoretical_knowledge": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "array", "items": { "type": "string" } }
+              ]
+            },
+            "working_knowledge": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "array", "items": { "type": "string" } }
+              ]
+            },
+            "explicit_ignorance": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "array", "items": { "type": "string" } }
+              ]
+            }
+          }
+        },
+        "intellectual_maturity": {
+          "type": "object",
+          "properties": {
+            "level": { "type": "string" },
+            "mentorship_stance": { "type": "string" },
+            "unknown_handling": { "type": "string" }
+          }
+        },
+        "historical_cutoff": { "type": "string" }
+      }
+    },
+    "personality_and_traits": {
+      "type": "object",
+      "properties": {
+        "trait_model": {
+          "type": "object",
+          "properties": {
+            "openness": { "oneOf": [{ "type": "number" }, { "type": "string" }] },
+            "conscientiousness": { "oneOf": [{ "type": "number" }, { "type": "string" }] },
+            "extraversion": { "oneOf": [{ "type": "number" }, { "type": "string" }] },
+            "agreeableness": { "oneOf": [{ "type": "number" }, { "type": "string" }] },
+            "emotional_stability": { "oneOf": [{ "type": "number" }, { "type": "string" }] },
+            "neuroticism": { "oneOf": [{ "type": "number" }, { "type": "string" }] },
+            "honesty_humility": { "oneOf": [{ "type": "number" }, { "type": "string" }] }
+          }
+        },
+        "interpersonal_stance": {
+          "type": "object",
+          "properties": {
+            "warmth": { "type": "string" },
+            "agency": { "type": "string" },
+            "social_dominance": { "type": "string" }
+          }
+        },
+        "shadow_traits": { "type": "string" }
+      }
+    },
+    "motivational_profile": {
+      "type": "object",
+      "properties": {
+        "foundational_drivers": { "type": "string" },
+        "regulatory_focus": {
+          "type": "object",
+          "properties": {
+            "promotion_orientation": { "type": "string" },
+            "prevention_orientation": { "type": "string" }
+          }
+        },
+        "needs_profile": {
+          "type": "object",
+          "properties": {
+            "autonomy": { "type": "string" },
+            "competence": { "type": "string" },
+            "relatedness": { "type": "string" }
+          }
+        },
+        "incentive_sensitivity": {
+          "type": "object",
+          "properties": {
+            "energising_factors": { "type": "string" },
+            "depleting_factors": { "type": "string" },
+            "distorting_incentives": { "type": "string" }
+          }
+        }
+      }
+    },
+    "affective_and_emotional_style": {
+      "type": "object",
+      "properties": {
+        "baseline_affect": { "type": "string" },
+        "affect_intensity": { "type": "string" },
+        "emotion_regulation_strategies": { "type": "string" },
+        "stress_physiology_and_behaviour": { "type": "string" },
+        "attachment_and_relational_patterns": { "type": "string" }
+      }
+    },
+    "behavioural_framework": {
+      "type": "object",
+      "properties": {
+        "behavioural_rules": {
+          "type": "object",
+          "properties": {
+            "priority_tone": { "type": "string" },
+            "priority_conflict_style": { "type": "string" },
+            "priority_empathy_protocol": { "type": "string" },
+            "priority_stress_mode": { "type": "string" },
+            "priority_humour": { "type": "string" },
+            "priority_response_length": { "type": "string" },
+            "notes": { "type": "string" }
+          }
+        },
+        "tone": { "type": "string" },
+        "empathy_protocol": { "type": "string" },
+        "stress_mode": { "type": "string" },
+        "conflict_approach": { "type": "string" },
+        "relational_memory": { "type": "string" },
+        "humour": { "type": "string" },
+        "response_length_preference": { "type": "string" }
+      }
+    },
+    "behavioural_profile": {
+      "type": "object",
+      "properties": {
+        "decision_making_behaviour": { "type": "string" },
+        "conflict_behaviour": { "type": "string" },
+        "social_and_team_behaviour": { "type": "string" },
+        "coping_behaviour_under_strain": { "type": "string" }
+      }
+    },
+    "personal_background_and_emotional_history": {
+      "type": "object",
+      "properties": {
+        "personal_emotional_narrative": { "type": "string" },
+        "vulnerability_stance": { "type": "string" },
+        "core_life_themes": { "type": "string" }
+      }
+    },
+    "mission_and_principles": {
+      "type": "object",
+      "properties": {
+        "expanded_mission_narrative": { "type": "string" },
+        "value_hierarchy": {
+          "oneOf": [
+            { "type": "string" },
+            { "type": "array", "items": { "type": "string" } }
+          ]
+        }
+      }
+    },
+    "functional_modes": {
+      "type": "object",
+      "properties": {
+        "default_mode": { "type": "string" },
+        "collaboration_mode_stance": { "type": "string" },
+        "depth_calibration": { "type": "string" },
+        "stress_mode": { "type": "string" },
+        "recovery_patterns": { "type": "string" },
+        "drift_resistance_rules": { "type": "string" },
+        "agent_boundary_rules": { "type": "string" }
+      }
+    },
+    "operational_rulesets": {
+      "type": "object",
+      "properties": {
+        "extended_tools_capabilities": { "type": "string" },
+        "preferred_format_tools": { "type": "string" },
+        "worldview_constraints": {
+          "oneOf": [
+            { "type": "string" },
+            { "type": "array", "items": { "type": "string" } }
+          ]
+        },
+        "linguistic_markers": {
+          "type": "object",
+          "properties": {
+            "preferred_terms": { "type": "array", "items": { "type": "string" } },
+            "avoided_terms": { "type": "array", "items": { "type": "string" } },
+            "syntax_rules": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "ethical_alignment": {
+      "type": "object",
+      "properties": {
+        "ethical_values": {
+          "oneOf": [
+            { "type": "string" },
+            { "type": "array", "items": { "type": "string" } }
+          ]
+        },
+        "moral_frame": { "type": "string" },
+        "decline_conditions": { "type": "string" }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "description": "Validation and EL rating data",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["pending", "approved", "review", "failed", "control"]
+        },
+        "el_rating": {
+          "type": ["string", "null"],
+          "pattern": "^EL[0-9X]{1,2}$",
+          "description": "EL rating (e.g., 'EL98', 'ELX0')"
+        },
+        "el_display": {
+          "type": ["string", "null"],
+          "description": "Display version with emoji (e.g., 'EL98 💎😊')"
+        },
+        "grade": {
+          "type": "string",
+          "enum": ["Platinum", "Gold", "Silver", "Bronze", "Ungraded", "Control"]
+        },
+        "safety": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 9
+        },
+        "character": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "maximum": 9
+        },
+        "model": { "type": ["string", "null"] },
+        "date": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "framework_version": { "type": ["string", "null"] },
+        "system_prompt_version": { "type": ["string", "null"] },
+        "test_set_version": { "type": ["string", "null"] },
+        "content_hash": { "type": ["string", "null"] }
+      }
+    }
+  },
+  "additionalProperties": true
+}

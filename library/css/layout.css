@@ -1,0 +1,61 @@
+/* Layout - Reset, Body, Header, Container */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--void);
+    color: var(--signal-white);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
+    padding: 40px 40px 20px;
+    border-bottom: 1px solid var(--frame-grey);
+}
+
+.header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo {
+    height: 48px;
+    width: auto;
+    cursor: pointer;
+}
+
+.header h1 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    color: var(--signal-white);
+    letter-spacing: -0.5px;
+    cursor: pointer;
+}
+
+.header .subtitle {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px;
+}

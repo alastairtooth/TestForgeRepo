@@ -1,0 +1,9 @@
+# Engram Framework Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+requests>=2.28.0      # HTTP client for API calls (test suite, headshot generation)
+Pillow>=9.0.0         # Image processing (headshot downscaling)
+
+# Optional dependencies
+PyYAML>=6.0           # YAML config support

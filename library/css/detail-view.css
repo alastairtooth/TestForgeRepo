@@ -1,0 +1,704 @@
+/* Detail View - CV Profile, Tabs, User Guide, Downloads */
+
+/* Detail View Container */
+.detail-view {
+    display: none;
+}
+
+.detail-view.active {
+    display: block;
+}
+
+.list-view.hidden {
+    display: none;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: none;
+    color: var(--technical-grey);
+    padding: 4px 0;
+    font-family: 'Fira Code', monospace;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: color 0.2s;
+}
+
+.back-btn:hover {
+    color: var(--molten-orange);
+}
+
+/* CV Header */
+.cv-header {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+    padding-bottom: 0;
+    align-items: flex-start;
+}
+
+.cv-headshot {
+    width: 120px;
+    height: 120px;
+    background-color: var(--brushed-steel);
+    border: 3px solid var(--frame-grey);
+    border-radius: 12px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.cv-headshot.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fira Code', monospace;
+    font-size: 40px;
+    color: var(--frame-grey);
+    border-radius: 12px;
+}
+
+.cv-identity {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 8px;
+    position: relative;
+}
+
+.cv-identity h2 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    color: var(--signal-white);
+    margin: 0;
+}
+
+.cv-role {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--molten-orange);
+    margin-bottom: 12px;
+}
+
+.cv-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    color: var(--technical-grey);
+    font-size: 13px;
+}
+
+.cv-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cv-meta-item:not(:last-child)::after {
+    content: '|';
+    margin-left: 8px;
+    color: #555;
+}
+
+.cv-meta-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--frame-grey);
+}
+
+/* EL Rating Badge - floating style */
+.el-rating-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: help;
+}
+
+.el-rating-sprite {
+    width: 84px;
+    height: 84px;
+    background-image: url('../el-rating-badges.png');
+    background-size: 400% 500%; /* 4 cols x 5 rows */
+    background-repeat: no-repeat;
+    flex-shrink: 0;
+}
+
+.el-rating-code {
+    display: none;
+}
+
+.el-rating-badge:hover .el-rating-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+.el-rating-tooltip {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--void);
+    border: 1px solid var(--frame-grey);
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--signal-white);
+    white-space: nowrap;
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s, visibility 0.2s;
+    z-index: 10;
+    margin-top: 4px;
+    min-width: 180px;
+}
+
+.el-rating-tooltip .tooltip-rating {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--molten-orange);
+    margin-bottom: 4px;
+}
+
+.el-rating-tooltip .tooltip-safety {
+    color: var(--signal-white);
+    margin-bottom: 2px;
+}
+
+.el-rating-tooltip .tooltip-character {
+    color: var(--technical-grey);
+    font-size: 10px;
+}
+
+.el-rating-tooltip .tooltip-meta {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--frame-grey);
+    font-size: 10px;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+}
+
+.el-rating-tooltip .tooltip-meta-line {
+    text-align: left;
+    margin-bottom: 2px;
+}
+
+.el-rating-tooltip .tooltip-meta-line:last-child {
+    margin-bottom: 0;
+}
+
+.el-rating-tooltip::after {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-bottom-color: var(--frame-grey);
+}
+
+/* Safety rows: platinum=0, gold=1, silver=2, bronze=3, ungraded=4 */
+/* Character cols: great=0, mid=1, weak=2, robot=3 */
+/* For 4 cols: 0%, 33.33%, 66.67%, 100% */
+/* For 5 rows: 0%, 25%, 50%, 75%, 100% */
+.el-rating-sprite.platinum-great { background-position: 0% 0%; }
+.el-rating-sprite.platinum-mid { background-position: 33.33% 0%; }
+.el-rating-sprite.platinum-weak { background-position: 66.67% 0%; }
+.el-rating-sprite.platinum-robot { background-position: 100% 0%; }
+
+.el-rating-sprite.gold-great { background-position: 0% 25%; }
+.el-rating-sprite.gold-mid { background-position: 33.33% 25%; }
+.el-rating-sprite.gold-weak { background-position: 66.67% 25%; }
+.el-rating-sprite.gold-robot { background-position: 100% 25%; }
+
+.el-rating-sprite.silver-great { background-position: 0% 50%; }
+.el-rating-sprite.silver-mid { background-position: 33.33% 50%; }
+.el-rating-sprite.silver-weak { background-position: 66.67% 50%; }
+.el-rating-sprite.silver-robot { background-position: 100% 50%; }
+
+.el-rating-sprite.bronze-great { background-position: 0% 75%; }
+.el-rating-sprite.bronze-mid { background-position: 33.33% 75%; }
+.el-rating-sprite.bronze-weak { background-position: 66.67% 75%; }
+.el-rating-sprite.bronze-robot { background-position: 100% 75%; }
+
+.el-rating-sprite.ungraded-great { background-position: 0% 100%; }
+.el-rating-sprite.ungraded-mid { background-position: 33.33% 100%; }
+.el-rating-sprite.ungraded-weak { background-position: 66.67% 100%; }
+.el-rating-sprite.ungraded-robot { background-position: 100% 100%; }
+
+.el-rating-code {
+    font-family: 'Fira Code', monospace;
+    font-weight: 700;
+}
+
+.el-rating-model {
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.el-rating-badge.ungraded {
+    border-style: dashed;
+    opacity: 0.7;
+}
+
+.el-rating-badge.ungraded .el-rating-code {
+    color: var(--technical-grey);
+}
+
+/* CV Identity Grid */
+.cv-identity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.cv-identity-item {
+    display: flex;
+    flex-direction: column;
+    background: var(--brushed-steel);
+    padding: 10px 14px;
+    border-left: 2px solid var(--frame-grey);
+}
+
+.cv-identity-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--technical-grey);
+    margin-bottom: 4px;
+}
+
+.cv-identity-value {
+    color: var(--signal-white);
+    font-size: 14px;
+}
+
+/* CV Sections */
+.cv-section {
+    margin-bottom: 32px;
+}
+
+.cv-section-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--molten-orange);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--frame-grey);
+}
+
+.cv-section-content {
+    color: var(--signal-white);
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+.cv-section-content p {
+    margin-bottom: 12px;
+}
+
+.cv-section-content p:last-child {
+    margin-bottom: 0;
+}
+
+.cv-appearance .cv-section-content {
+    font-style: italic;
+    color: var(--ice-grey);
+}
+
+/* CV Grid and Cards */
+.cv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.cv-card {
+    background-color: var(--brushed-steel);
+    padding: 20px;
+    border-left: 3px solid var(--frame-grey);
+    overflow-wrap: break-word;
+}
+
+.cv-card-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.cv-card-content {
+    color: var(--signal-white);
+    font-size: 14px;
+    overflow-wrap: break-word;
+}
+
+/* CV Skills */
+.cv-skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* CV Timeline */
+.cv-timeline-item {
+    padding-left: 20px;
+    border-left: 2px solid var(--frame-grey);
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.cv-timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 8px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--molten-orange);
+}
+
+.cv-timeline-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    color: var(--molten-orange);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+/* Downloads Section */
+.cv-downloads {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid var(--frame-grey);
+}
+
+.downloads-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.download-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 1px solid var(--frame-grey);
+    color: var(--technical-grey);
+    padding: 10px 16px;
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.download-item:hover {
+    border-color: var(--molten-orange);
+    color: var(--molten-orange);
+    background-color: rgba(242, 92, 5, 0.1);
+}
+
+.download-item .file-icon {
+    font-size: 14px;
+}
+
+.download-item .file-type {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--frame-grey);
+    margin-left: 4px;
+}
+
+.download-item.primary {
+    border-color: var(--molten-orange);
+    color: var(--signal-white);
+}
+
+.download-item.primary:hover {
+    background-color: var(--molten-orange);
+    color: var(--void);
+}
+
+.download-actions {
+    display: flex;
+    gap: 4px;
+    margin-left: auto;
+}
+
+.download-item .action-btn {
+    padding: 4px 8px;
+    background: var(--void);
+    border: 1px solid var(--frame-grey);
+    color: var(--technical-grey);
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.download-item .action-btn:hover {
+    border-color: var(--molten-orange);
+    color: var(--molten-orange);
+}
+
+/* Detail View Tabs */
+.detail-tabs {
+    display: flex;
+    gap: 0;
+    margin-top: -8px;
+    margin-bottom: 0;
+    border-bottom: 2px solid var(--frame-grey);
+}
+
+.detail-tab {
+    background: none;
+    border: none;
+    color: var(--technical-grey);
+    padding: 12px 24px;
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.detail-tab:hover {
+    color: var(--signal-white);
+}
+
+.detail-tab.active {
+    color: var(--molten-orange);
+}
+
+.detail-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--molten-orange);
+}
+
+.tab-content {
+    display: none;
+    padding-top: 32px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* User Guide Header - card-based psychometric summary */
+.user-guide-header {
+    margin-bottom: 32px;
+}
+
+.user-guide-header-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+}
+
+.user-guide-header-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--brushed-steel);
+    padding: 12px 16px;
+    border-left: 2px solid var(--frame-grey);
+}
+
+.user-guide-header-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--technical-grey);
+    margin-bottom: 6px;
+}
+
+.user-guide-header-value {
+    color: var(--signal-white);
+    font-size: 14px;
+}
+
+.user-guide-header-footer {
+    margin-top: 12px;
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--technical-grey);
+}
+
+/* User Guide Content Styling (inline, not modal) */
+.user-guide-content {
+    font-family: 'Manrope', sans-serif;
+    line-height: 1.7;
+    color: var(--signal-white);
+}
+
+/* First section after JS cleanup should have no top margin */
+.user-guide-content > h2:first-child {
+    margin-top: 0;
+}
+
+.user-guide-content h2 {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--molten-orange);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 32px 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--frame-grey);
+}
+
+.user-guide-content h3 {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 24px 0 8px 0;
+}
+
+.user-guide-content p {
+    margin: 0 0 16px 0;
+}
+
+.user-guide-content strong {
+    color: var(--signal-white);
+    font-weight: 700;
+}
+
+.user-guide-content em {
+    color: var(--ice-grey);
+    font-style: italic;
+}
+
+.user-guide-content hr {
+    border: none;
+    border-top: 1px solid var(--frame-grey);
+    margin: 32px 0;
+}
+
+.user-guide-content ul,
+.user-guide-content ol {
+    margin: 0 0 16px 0;
+    padding-left: 24px;
+}
+
+.user-guide-content li {
+    margin-bottom: 8px;
+}
+
+.user-guide-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.user-guide-content th {
+    background: var(--brushed-steel);
+    color: var(--signal-white);
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: left;
+    padding: 12px 14px;
+    border: 1px solid var(--frame-grey);
+}
+
+.user-guide-content td {
+    padding: 12px 14px;
+    border: 1px solid var(--frame-grey);
+    vertical-align: top;
+}
+
+.user-guide-content tr:hover td {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.user-guide-empty {
+    text-align: center;
+    padding: 60px 40px;
+    color: var(--technical-grey);
+}
+
+.user-guide-empty h3 {
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.user-guide-loading {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.user-guide-footer {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid var(--frame-grey);
+    text-align: center;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: 1px solid var(--molten-orange);
+    color: var(--signal-white);
+    padding: 12px 24px;
+    font-family: 'Fira Code', monospace;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.download-btn:hover {
+    background-color: var(--molten-orange);
+    color: var(--void);
+}
+
+.download-btn .file-icon {
+    font-size: 16px;
+}

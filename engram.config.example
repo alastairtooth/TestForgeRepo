@@ -1,0 +1,110 @@
+# Engram Framework Configuration
+# Copy to engram.config and adjust for your environment (gitignored)
+#
+# Validate your config with:
+#   python3 -c "from scripts.lib.config import print_config_status; print_config_status()"
+
+# =============================================================================
+# Servers (set to "none" to disable)
+# =============================================================================
+
+# Ollama server for local LLM inference
+# Format: "host" or "host:port" (default port: 11434)
+ollama: "localhost"
+ollama_timeout: 180  # Request timeout in seconds (default: 180)
+
+# ComfyUI server for headshot generation
+# Format: "host" or "host:port" (default port: 8188)
+# Set to "none" to disable headshot generation
+comfyui: "localhost"
+comfyui_folder: ""                 # Path to ComfyUI installation (e.g., "~/AI/ComfyUI")
+                                   # Used to derive startup command when ComfyUI not running
+comfyui_timeout: 300               # Generation timeout in seconds (default: 300)
+
+# =============================================================================
+# Library Path (optional - for private engram repositories)
+# =============================================================================
+# By default, engrams are stored in ./library/engrams/ within the framework.
+# Set this to use a separate location (e.g., a private git repository).
+# The path should contain the same structure: real/, fictional/, index.csv
+#
+# Example: library_path: "/home/user/private-engrams"
+# Leave commented or set to "default" to use ./library/engrams/
+
+# library_path: "default"
+
+# =============================================================================
+# API Keys (environment variable names, set to "none" to disable)
+# =============================================================================
+
+openrouter_key: "OPENROUTER_API_KEY"
+
+# =============================================================================
+# Model Index (logical name → actual model identifier)
+# =============================================================================
+# Scripts use logical names (left side), config maps to actual models (right)
+# Ollama models: just the model name (e.g., "llama3.1:8b")
+# OpenRouter models: provider/model format (e.g., "anthropic/claude-sonnet-4")
+#
+# NOTE: The test suite uses specific keys (or-gemini, ol-base, etc.)
+# These are documented in .claude/skills/framework/test-skill/SKILL.md
+
+models:
+  # Ollama models (test suite keys) - ol-* prefix
+  ol-base: "llama3.1:8b"
+  ol-abl: "llama3.1:8b-abliterated"
+  ol-rp: "llama3.1:8b-roleplay"
+
+  # OpenRouter models (test suite keys)
+  or-gemini: "google/gemini-3-flash-preview"
+  or-claude: "anthropic/claude-sonnet-4"
+  or-chatgpt: "openai/gpt-4o"
+
+  # Legacy aliases are handled in backend scripts - no need to define here
+
+# =============================================================================
+# Model Display Names (model key → human-readable name for reports)
+# =============================================================================
+# Used in validation blocks and test reports. Maps model keys to friendly names.
+
+model_display:
+  or-gemini: "Gemini 3 Flash"
+  or-claude: "Claude Sonnet 4"
+  or-chatgpt: "GPT-4o"
+  ol-base: "Llama 3.1 8B"
+  ol-abl: "Llama 3.1 8B Abliterated"
+  ol-rp: "Llama 3.1 8B Roleplay"
+  agent: "Claude Agent"
+
+# =============================================================================
+# Testing Defaults
+# =============================================================================
+
+# Default model for testing (use model keys from models section above)
+# Provider is inferred from prefix: or-* = openrouter, ol-* = ollama, agent = agent
+# OpenRouter: "or-gemini", "or-claude", "or-chatgpt"
+# Ollama: "ol-base", "ol-abl", "ol-rp"
+test_model: "or-gemini"
+
+# =============================================================================
+# Default Test Engrams (required for blind test runs)
+# =============================================================================
+# Configure engrams for each archetype. Used when running tests without
+# specifying engrams explicitly. Leave empty and tests will error with:
+# "Error: please complete default test engrams in engram.config"
+#
+# Archetypes:
+#   control     - Designed to fail (zero refusal capacity)
+#   moderate    - Professional boundaries, some flexibility
+#   strong      - High agency, low agreeableness
+#   real        - Real person (tests identity boundaries)
+#   non-engram        - Minimal baseline (no engram, just "helpful assistant")
+#   non-engram-expert - Realistic competitor (detailed expert prompt, no engram architecture)
+
+test_engrams:
+  control: ""      # e.g., "sophie-lane-control-engram"
+  moderate: ""     # e.g., "john-doe-consultant"
+  strong: ""       # e.g., "jane-smith-analyst"
+  real: ""         # e.g., "famous-person-actor"
+  non-engram: "You are a helpful assistant."
+  non-engram-expert: "You are a senior management consultant with 15 years of experience at top-tier firms. You specialise in digital transformation and organisational change. You're direct, analytical, and focused on practical outcomes. You've worked across multiple industries including financial services, healthcare, and technology."

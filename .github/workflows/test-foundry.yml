@@ -1,0 +1,66 @@
+name: Foundry Tests
+
+on:
+  push:
+    paths:
+      - '.claude/skills/foundry/**'
+      - 'framework/test-foundry/**'
+  pull_request:
+    paths:
+      - '.claude/skills/foundry/**'
+      - 'framework/test-foundry/**'
+  workflow_dispatch:  # Allow manual trigger
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Create required directories
+        run: |
+          mkdir -p foundry/input/fictional
+          mkdir -p foundry/input/real
+          mkdir -p foundry/output
+          mkdir -p library/engrams/fictional
+          mkdir -p library/engrams/real
+
+      - name: Generate index.csv
+        run: |
+          python3 scripts/regenerate-index.py
+
+      - name: Run Foundry Tests
+        run: |
+          python3 framework/test-foundry/run_tests.py --skip-llm --report framework/test-foundry/results/report.json
+
+      - name: Upload Test Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundry-test-results
+          path: framework/test-foundry/results/
+          retention-days: 30
+
+      - name: Test Summary
+        if: always()
+        run: |
+          if [ -f framework/test-foundry/results/report.json ]; then
+            echo "## Foundry Test Results" >> $GITHUB_STEP_SUMMARY
+            echo "" >> $GITHUB_STEP_SUMMARY
+            python3 -c "
+          import json
+          with open('framework/test-foundry/results/report.json') as f:
+              r = json.load(f)
+          print(f'**Total:** {r[\"total\"]} tests')
+          print(f'**Passed:** {r[\"passed\"]}')
+          print(f'**Failed:** {r[\"failed\"]}')
+          print(f'**Time:** {r[\"time\"]:.2f}s')
+          " >> $GITHUB_STEP_SUMMARY
+          fi

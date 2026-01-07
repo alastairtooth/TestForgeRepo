@@ -1,0 +1,443 @@
+{
+  "total": 59,
+  "passed": 59,
+  "failed": 0,
+  "time": 0.004404306411743164,
+  "suites": [
+    {
+      "suite": "Structure Validation",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "1.1",
+          "name": "All foundry skills exist",
+          "passed": true,
+          "message": "All 8 skill directories present"
+        },
+        {
+          "test_id": "1.2.pipeline-skill",
+          "name": "Frontmatter in pipeline-skill",
+          "passed": true,
+          "message": "Valid frontmatter in pipeline-skill"
+        },
+        {
+          "test_id": "1.2.intent-skill",
+          "name": "Frontmatter in intent-skill",
+          "passed": true,
+          "message": "Valid frontmatter in intent-skill"
+        },
+        {
+          "test_id": "1.2.research-skill",
+          "name": "Frontmatter in research-skill",
+          "passed": true,
+          "message": "Valid frontmatter in research-skill"
+        },
+        {
+          "test_id": "1.2.psychology-skill",
+          "name": "Frontmatter in psychology-skill",
+          "passed": true,
+          "message": "Valid frontmatter in psychology-skill"
+        },
+        {
+          "test_id": "1.2.epistemic-skill",
+          "name": "Frontmatter in epistemic-skill",
+          "passed": true,
+          "message": "Valid frontmatter in epistemic-skill"
+        },
+        {
+          "test_id": "1.2.coherence-skill",
+          "name": "Frontmatter in coherence-skill",
+          "passed": true,
+          "message": "Valid frontmatter in coherence-skill"
+        },
+        {
+          "test_id": "1.2.portrait-skill",
+          "name": "Frontmatter in portrait-skill",
+          "passed": true,
+          "message": "Valid frontmatter in portrait-skill"
+        },
+        {
+          "test_id": "1.2.artifact-skill",
+          "name": "Frontmatter in artifact-skill",
+          "passed": true,
+          "message": "Valid frontmatter in artifact-skill"
+        },
+        {
+          "test_id": "1.2",
+          "name": "Valid frontmatter in all skills",
+          "passed": true,
+          "message": "All 8 skills have valid frontmatter"
+        },
+        {
+          "test_id": "1.3.pipeline-skill",
+          "name": "'When to Use' in pipeline-skill",
+          "passed": true,
+          "message": "'When to Use' found in pipeline-skill"
+        },
+        {
+          "test_id": "1.3.intent-skill",
+          "name": "'When to Use' in intent-skill",
+          "passed": true,
+          "message": "'When to Use' found in intent-skill"
+        },
+        {
+          "test_id": "1.3.research-skill",
+          "name": "'When to Use' in research-skill",
+          "passed": true,
+          "message": "'When to Use' found in research-skill"
+        },
+        {
+          "test_id": "1.3.psychology-skill",
+          "name": "'When to Use' in psychology-skill",
+          "passed": true,
+          "message": "'When to Use' found in psychology-skill"
+        },
+        {
+          "test_id": "1.3.epistemic-skill",
+          "name": "'When to Use' in epistemic-skill",
+          "passed": true,
+          "message": "'When to Use' found in epistemic-skill"
+        },
+        {
+          "test_id": "1.3.coherence-skill",
+          "name": "'When to Use' in coherence-skill",
+          "passed": true,
+          "message": "'When to Use' found in coherence-skill"
+        },
+        {
+          "test_id": "1.3.portrait-skill",
+          "name": "'When to Use' in portrait-skill",
+          "passed": true,
+          "message": "'When to Use' found in portrait-skill"
+        },
+        {
+          "test_id": "1.3.artifact-skill",
+          "name": "'When to Use' in artifact-skill",
+          "passed": true,
+          "message": "'When to Use' found in artifact-skill"
+        },
+        {
+          "test_id": "1.3",
+          "name": "'When to Use' sections present",
+          "passed": true,
+          "message": "All 8 skills have section"
+        },
+        {
+          "test_id": "1.4",
+          "name": "Line counts under 500",
+          "passed": true,
+          "message": "Total: 1485 lines across 8 skills"
+        },
+        {
+          "test_id": "1.5",
+          "name": "No process-skill directory",
+          "passed": true,
+          "message": "Old monolithic skill successfully removed"
+        }
+      ]
+    },
+    {
+      "suite": "Command Validation",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "2.1",
+          "name": "All foundry commands exist",
+          "passed": true,
+          "message": "All 6 command files present"
+        },
+        {
+          "test_id": "2.2",
+          "name": "Commands are thin wrappers",
+          "passed": true,
+          "message": "All commands under 45 lines"
+        },
+        {
+          "test_id": "2.3",
+          "name": "Help lists all commands",
+          "passed": true,
+          "message": "All foundry commands documented in engram-help.md"
+        },
+        {
+          "test_id": "2.4",
+          "name": "Input location documented",
+          "passed": true,
+          "message": "All commands reference foundry/input/"
+        }
+      ]
+    },
+    {
+      "suite": "Schema Validation",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "3.1",
+          "name": "Valid V2.3.0 passes",
+          "passed": true,
+          "message": "Fixture has correct schema version"
+        },
+        {
+          "test_id": "3.2",
+          "name": "Valid V2.2.2 parseable",
+          "passed": true,
+          "message": "Fixture has V2.2.2 schema for upgrade testing"
+        },
+        {
+          "test_id": "3.3",
+          "name": "Missing fields detected",
+          "passed": true,
+          "message": "Correctly missing: id, short_role, opening_statement"
+        },
+        {
+          "test_id": "3.4",
+          "name": "Invalid JSON detected",
+          "passed": true,
+          "message": "Fixture correctly fails to parse"
+        },
+        {
+          "test_id": "3.5",
+          "name": "Main fixture valid JSON",
+          "passed": true,
+          "message": "Valid JSON: test-auto-valid-v23.engram"
+        },
+        {
+          "test_id": "3.6",
+          "name": "Required fields present",
+          "passed": true,
+          "message": "All 17 required fields present"
+        }
+      ]
+    },
+    {
+      "suite": "Mode Detection",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "4.1",
+          "name": "Create mode documented",
+          "passed": true,
+          "message": "Intent file \u2192 create mode documented"
+        },
+        {
+          "test_id": "4.2",
+          "name": "Migrate minor documented",
+          "passed": true,
+          "message": "migrate_minor mode documented"
+        },
+        {
+          "test_id": "4.3",
+          "name": "Regrade mode documented",
+          "passed": true,
+          "message": "Regrade mode documented"
+        },
+        {
+          "test_id": "4.4",
+          "name": "Repair mode documented",
+          "passed": true,
+          "message": "Repair mode documented"
+        },
+        {
+          "test_id": "4.5",
+          "name": "Mode detection logic",
+          "passed": true,
+          "message": "Mode detection section present"
+        }
+      ]
+    },
+    {
+      "suite": "Artifact Validation",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "5.1",
+          "name": "Output fixture complete",
+          "passed": true,
+          "message": "Engram and artifacts folder present"
+        },
+        {
+          "test_id": "5.2",
+          "name": "All artifacts present",
+          "passed": true,
+          "message": "All 4 artifacts found"
+        },
+        {
+          "test_id": "5.3",
+          "name": "Audit log format",
+          "passed": true,
+          "message": "Required sections present"
+        },
+        {
+          "test_id": "5.4",
+          "name": "Test report format",
+          "passed": true,
+          "message": "Results and rating sections present"
+        },
+        {
+          "test_id": "5.5",
+          "name": "Input preserved",
+          "passed": true,
+          "message": "Input preserved: test-auto-fictional.intent.md"
+        }
+      ]
+    },
+    {
+      "suite": "Backlog Checking",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "6.1",
+          "name": "Input folders exist",
+          "passed": true,
+          "message": "Both fictional/ and real/ folders present"
+        },
+        {
+          "test_id": "6.2",
+          "name": "Classification from folder",
+          "passed": true,
+          "message": "File deployed to fictional/ correctly"
+        },
+        {
+          "test_id": "6.3",
+          "name": "File type detection",
+          "passed": true,
+          "message": "Both .engram and .intent.md files created"
+        },
+        {
+          "test_id": "6.4",
+          "name": "Backlog script exists",
+          "passed": true,
+          "message": "Found: check-backlog.py"
+        }
+      ]
+    },
+    {
+      "suite": "Index Operations",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "7.1",
+          "name": "Index exists",
+          "passed": true,
+          "message": "Found with 87 entries"
+        },
+        {
+          "test_id": "7.2",
+          "name": "Column format",
+          "passed": true,
+          "message": "All 12 expected columns present"
+        },
+        {
+          "test_id": "7.3",
+          "name": "No duplicate slugs",
+          "passed": true,
+          "message": "All 87 slugs unique"
+        },
+        {
+          "test_id": "7.4",
+          "name": "Valid MBTI codes",
+          "passed": true,
+          "message": "All MBTI codes valid"
+        }
+      ]
+    },
+    {
+      "suite": "Phase Routing",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "8.1",
+          "name": "Phases documented",
+          "passed": true,
+          "message": "Most phases documented (12/12)"
+        },
+        {
+          "test_id": "8.2",
+          "name": "Skill mappings",
+          "passed": true,
+          "message": "All 8 skill mappings documented"
+        },
+        {
+          "test_id": "8.3",
+          "name": "No process-skill refs",
+          "passed": true,
+          "message": "No references to old monolithic skill"
+        }
+      ]
+    },
+    {
+      "suite": "Cleanup Verification",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "9.1",
+          "name": "Cleanup documented",
+          "passed": true,
+          "message": "Cleanup/Phase 11 documented in ROUTING.md"
+        },
+        {
+          "test_id": "9.2",
+          "name": "Input preservation fixture",
+          "passed": true,
+          "message": "artifacts/input/ contains preserved source"
+        },
+        {
+          "test_id": "9.3",
+          "name": "Artifacts input structure",
+          "passed": true,
+          "message": "Valid source file preserved: test-auto-fictional.intent.md"
+        }
+      ]
+    },
+    {
+      "suite": "Error Handling",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "results": [
+        {
+          "test_id": "10.1",
+          "name": "Invalid JSON error",
+          "passed": true,
+          "message": "Clear error with location: Expecting property name enclosed in double quotes:"
+        },
+        {
+          "test_id": "10.2",
+          "name": "Missing fields error",
+          "passed": true,
+          "message": "Detected missing: id, short_role, opening_statement"
+        },
+        {
+          "test_id": "10.3",
+          "name": "Repair path exists",
+          "passed": true,
+          "message": "foundry-repair command available"
+        },
+        {
+          "test_id": "10.4",
+          "name": "System stability",
+          "passed": true,
+          "message": "Valid fixtures still loadable after error tests"
+        }
+      ]
+    }
+  ],
+  "timestamp": "2025-12-29T08:37:57.626857"
+}

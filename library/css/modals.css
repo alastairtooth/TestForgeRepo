@@ -1,0 +1,289 @@
+/* Modals - File Viewer, Image Lightbox */
+
+/* File Viewer Modal */
+.file-viewer-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 1000;
+    padding: 40px;
+    overflow: auto;
+}
+
+.file-viewer-overlay.active {
+    display: block;
+}
+
+.file-viewer {
+    max-width: 1000px;
+    width: 90%;
+    margin: 0 auto;
+    background: var(--void);
+    border: 1px solid var(--frame-grey);
+}
+
+.file-viewer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--frame-grey);
+    background: var(--brushed-steel);
+}
+
+.file-viewer-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+    color: var(--signal-white);
+}
+
+.file-viewer-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.file-viewer-btn {
+    background: none;
+    border: 1px solid var(--frame-grey);
+    color: var(--technical-grey);
+    padding: 8px 16px;
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.file-viewer-btn:hover {
+    border-color: var(--molten-orange);
+    color: var(--molten-orange);
+}
+
+.file-viewer-btn.copied {
+    border-color: var(--terminal-green);
+    color: var(--terminal-green);
+}
+
+.file-viewer-content {
+    padding: 20px;
+    font-family: 'Fira Code', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--signal-white);
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-height: 70vh;
+    overflow: auto;
+}
+
+.file-viewer-content.json {
+    color: var(--terminal-green);
+}
+
+.file-viewer-content.markdown {
+    font-family: 'Manrope', sans-serif;
+    white-space: normal;
+    padding: 12px 24px;
+}
+
+/* h1 "USER MANUAL" - small label like cv-section-title style */
+.file-viewer-content.markdown h1 {
+    font-size: 11px;
+    font-weight: 700;
+    font-family: 'Fira Code', monospace;
+    color: var(--frame-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 8px 0;
+    padding: 0;
+    border: none;
+}
+
+/* First h2 is the name - large like cv-identity h2 */
+.file-viewer-content.markdown h1 + h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--signal-white);
+    text-transform: none;
+    letter-spacing: -0.5px;
+    margin: 0 0 32px 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--frame-grey);
+}
+
+/* Section h2 headers - match cv-section-title exactly */
+.file-viewer-content.markdown h2 {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--molten-orange);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 32px 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--frame-grey);
+}
+
+/* h3 subsection headers */
+.file-viewer-content.markdown h3 {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 24px 0 8px 0;
+}
+
+.file-viewer-content.markdown p {
+    margin: 0 0 16px 0;
+    line-height: 1.7;
+    color: var(--signal-white);
+}
+
+.file-viewer-content.markdown strong {
+    color: var(--signal-white);
+    font-weight: 700;
+}
+
+.file-viewer-content.markdown em {
+    color: var(--ice-grey);
+    font-style: italic;
+}
+
+.file-viewer-content.markdown hr {
+    border: none;
+    border-top: 1px solid var(--frame-grey);
+    margin: 32px 0;
+}
+
+.file-viewer-content.markdown ul,
+.file-viewer-content.markdown ol {
+    margin: 0 0 16px 0;
+    padding-left: 24px;
+    color: var(--signal-white);
+}
+
+.file-viewer-content.markdown li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.file-viewer-content.markdown table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.file-viewer-content.markdown th {
+    background: var(--brushed-steel);
+    color: var(--signal-white);
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: left;
+    padding: 12px 14px;
+    border: 1px solid var(--frame-grey);
+}
+
+.file-viewer-content.markdown td {
+    padding: 12px 14px;
+    border: 1px solid var(--frame-grey);
+    vertical-align: top;
+    color: var(--signal-white);
+}
+
+.file-viewer-content.markdown tr:hover td {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.file-viewer-content.markdown code {
+    font-family: 'Fira Code', monospace;
+    background: var(--brushed-steel);
+    padding: 2px 6px;
+    font-size: 12px;
+    color: var(--terminal-green);
+}
+
+.file-viewer-content.markdown pre {
+    background: var(--brushed-steel);
+    padding: 16px;
+    overflow-x: auto;
+    margin: 16px 0;
+}
+
+.file-viewer-content.markdown pre code {
+    background: none;
+    padding: 0;
+}
+
+.file-viewer-content.markdown blockquote {
+    border-left: 3px solid var(--molten-orange);
+    margin: 16px 0;
+    padding: 12px 20px;
+    background: rgba(242, 92, 5, 0.1);
+    color: var(--ice-grey);
+}
+
+/* Image Lightbox */
+.image-lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 1001;
+    padding: 40px;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-lightbox.active {
+    display: flex;
+}
+
+.image-lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border: 2px solid var(--frame-grey);
+    cursor: default;
+}
+
+.image-lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: none;
+    border: 1px solid var(--frame-grey);
+    color: var(--technical-grey);
+    padding: 10px 20px;
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.image-lightbox-close:hover {
+    border-color: var(--molten-orange);
+    color: var(--molten-orange);
+}
+
+.cv-headshot:not(.placeholder) {
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.cv-headshot:not(.placeholder):hover {
+    border-color: var(--molten-orange);
+}

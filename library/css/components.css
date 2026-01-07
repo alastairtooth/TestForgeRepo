@@ -1,0 +1,300 @@
+/* Components - Search, Filters, Table, Badges, States */
+
+/* Search Section */
+.search-section {
+    margin-bottom: 32px;
+}
+
+.search-row {
+    display: flex;
+    gap: 0;
+    margin-bottom: 16px;
+}
+
+.search-input {
+    flex: 1;
+    height: 56px;
+    background-color: var(--void);
+    border: 2px solid var(--frame-grey);
+    border-right: none;
+    color: var(--signal-white);
+    padding: 0 20px;
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: #666666;
+    opacity: 1;
+}
+
+.search-input:focus {
+    border-color: var(--molten-orange);
+}
+
+.search-btn {
+    height: 56px;
+    background-color: var(--brushed-steel);
+    color: var(--signal-white);
+    border: none;
+    padding: 0 35px;
+    font-family: 'Fira Code', monospace;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.search-btn:hover {
+    background-color: var(--molten-orange);
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter-label {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.filter-select {
+    height: 40px;
+    min-width: 80px;
+    max-width: 160px;
+    background-color: var(--brushed-steel);
+    border: 1px solid var(--frame-grey);
+    color: var(--signal-white);
+    padding: 0 16px;
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    outline: none;
+    appearance: none;
+    padding-right: 32px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23A0A0A0' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.filter-select:hover {
+    border-color: var(--molten-orange);
+}
+
+.filter-select option {
+    background-color: var(--void);
+}
+
+/* Results Stats */
+.results-stats {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--frame-grey);
+}
+
+.results-stats .count {
+    color: var(--terminal-green);
+}
+
+/* Table */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--technical-grey);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: left;
+    padding: 16px 12px;
+    border-bottom: 2px solid var(--frame-grey);
+    background-color: var(--brushed-steel);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+th:hover {
+    color: var(--molten-orange);
+}
+
+th .sort-indicator {
+    margin-left: 8px;
+    opacity: 0.5;
+}
+
+th.sorted .sort-indicator {
+    opacity: 1;
+    color: var(--molten-orange);
+}
+
+td {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--frame-grey);
+    vertical-align: top;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+tr.clickable-row {
+    cursor: pointer;
+}
+
+tr.clickable-row:hover td {
+    background-color: var(--brushed-steel);
+}
+
+tr.clickable-row:hover td:first-child {
+    box-shadow: inset 3px 0 0 var(--molten-orange);
+}
+
+.name-cell {
+    font-weight: 700;
+    color: var(--signal-white);
+}
+
+.name-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.name-text {
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+.list-thumbnail {
+    width: 28px;
+    height: 28px;
+    object-fit: cover;
+    border: 1px solid var(--frame-grey);
+    flex-shrink: 0;
+}
+
+.list-thumbnail.placeholder {
+    background: var(--brushed-steel);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    color: var(--frame-grey);
+}
+
+.role-cell {
+    color: var(--signal-white);
+}
+
+.meta-cell {
+    color: var(--technical-grey);
+    font-size: 13px;
+}
+
+.classification-badge {
+    display: inline-block;
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 8px;
+    border: 1px solid;
+    white-space: nowrap;
+}
+
+.classification-badge.fictional {
+    color: var(--terminal-green);
+    border-color: var(--terminal-green);
+}
+
+.classification-badge.real {
+    color: var(--molten-orange);
+    border-color: var(--molten-orange);
+}
+
+.skills-cell {
+    color: var(--technical-grey);
+    font-size: 12px;
+    max-width: 300px;
+}
+
+.skills-cell .skill-tag, .skill-tag {
+    display: inline-block;
+    background-color: var(--brushed-steel);
+    padding: 2px 6px;
+    margin: 2px;
+    font-family: 'Fira Code', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 80px 40px;
+    color: var(--technical-grey);
+}
+
+.empty-state h2 {
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    font-size: 13px;
+}
+
+/* Loading State */
+.loading {
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.loading-text {
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--technical-grey);
+}

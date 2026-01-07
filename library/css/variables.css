@@ -1,0 +1,12 @@
+/* Variables - Color System and Design Tokens */
+
+:root {
+    --void: #1A1A1A;
+    --signal-white: #FFFFFF;
+    --technical-grey: #A0A0A0;
+    --brushed-steel: #3C3C3C;
+    --frame-grey: #555555;
+    --molten-orange: #F25C05;
+    --terminal-green: #33FF57;
+    --ice-grey: #B8C4CE;
+}

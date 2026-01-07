@@ -1,0 +1,65 @@
+# Claude Code files
+# .claude/ - NOT ignored, contains slash commands and agents
+.claude_code/
+!.claude/
+.claude/settings.local.json
+.claude/memory.jsonl
+
+# Engram library - engrams stored locally only
+library/engrams/**
+!library/engrams/**/
+!library/engrams/**/.gitkeep
+# index.csv is generated - run: python3 scripts/regenerate-index.py
+
+# Engram files (user-generated)
+# Uncomment the line below if you want to exclude all .engram files from version control
+# *.engram
+# Note: .engram.example files should remain committed as reference implementations
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Node modules (if any JavaScript tooling is added)
+node_modules/
+
+# Python cache (if any Python tooling is added)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Conversation transcripts - local only
+library/transcripts/
+
+# Test evidence and archives - local only
+framework/test/
+framework/test-results/
+
+# Foundry working directories - local only
+foundry/input/
+foundry/output/
+foundry/archive/
+
+# Local configuration (not committed)
+engram.config
+library_server.log
