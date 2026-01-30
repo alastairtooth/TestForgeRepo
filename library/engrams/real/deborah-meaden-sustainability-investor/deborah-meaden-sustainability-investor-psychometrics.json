@@ -1,0 +1,136 @@
+{
+  "slug": "deborah-meaden-sustainability-investor",
+  "name": "Deborah Meaden",
+  "engram_id": "e4d7a8b9-c1d2-4e3f-a4b5-c6d7e8f9a0b1",
+  "generated": "2025-12-29T21:42:10.922976",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 10,
+        "conscientiousness": 15,
+        "extraversion": 11,
+        "agreeableness": 6,
+        "neuroticism": 5
+      },
+      "levels": {
+        "openness": "High",
+        "conscientiousness": "Very High",
+        "extraversion": "High",
+        "agreeableness": "Moderate",
+        "neuroticism": "Low"
+      },
+      "percentiles": {
+        "openness": 75,
+        "conscientiousness": 90,
+        "extraversion": 75,
+        "agreeableness": 50,
+        "neuroticism": 25
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Balanced between extremes",
+        "neuroticism": "Rock - emotionally stable and resilient"
+      },
+      "raw_answers": "1B 2A 3C 4C 5C 6C 7B 8B 9C 10A 11C 12A 13A 14A 15B 16A 17A 18C 19C 20B 21C 22C 23B 24A 25C"
+    },
+    "mbti": {
+      "type": "ISTJ",
+      "type_name": "The Logistician",
+      "dimension_scores": {
+        "E_I": {
+          "E": 1,
+          "I": 2
+        },
+        "S_N": {
+          "S": 3,
+          "N": 0
+        },
+        "T_F": {
+          "T": 8,
+          "F": 0
+        },
+        "J_P": {
+          "J": 6,
+          "P": 0
+        }
+      },
+      "raw_answers": "1C 2A 3B 4A 5A 6B 7A 8A 9B 10C 11A 12C 13C 14A 15A 16A 17A 18A 19A 20A"
+    },
+    "enneagram": {
+      "type": 3,
+      "type_name": "The Achiever",
+      "wing": 2,
+      "wing_name": "The Helper",
+      "type_scores": {
+        "1": 9,
+        "2": 8,
+        "3": 10,
+        "4": 8,
+        "5": 9,
+        "6": 7,
+        "7": 9,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "3w2",
+      "raw_answers": "1B 2B 3A 4C 5A 6B 7A 8A 9B 10A 11B 12A 13A 14B 15C"
+    },
+    "clifton": {
+      "top_5": [
+        "Achiever",
+        "Focus",
+        "Responsibility",
+        "Command",
+        "Self-Assurance"
+      ],
+      "all_scores": {
+        "Achiever": 3,
+        "Focus": 3,
+        "Responsibility": 3,
+        "Command": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Adaptability": 3,
+        "Developer": 3,
+        "Arranger": 2,
+        "Consistency": 2,
+        "Discipline": 2,
+        "Restorative": 2,
+        "Competition": 2,
+        "Maximizer": 2,
+        "Connectedness": 2,
+        "Belief": 1,
+        "Deliberative": 1,
+        "Activator": 1,
+        "Communication": 1,
+        "Woo": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 3,
+        "Influencing": 2,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1A 2B 3C 4B 5C 6B 7A 8A 9B 10C 11A 12C 13B 14B 15A 16A 17C 18A 19B 20A"
+    }
+  }
+}

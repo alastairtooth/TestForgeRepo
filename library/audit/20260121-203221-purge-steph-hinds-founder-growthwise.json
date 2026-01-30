@@ -1,0 +1,11 @@
+{
+  "operation": "purge",
+  "slug": "steph-hinds-founder-growthwise",
+  "timestamp": "2026-01-21T20:32:21.478705",
+  "assets_deleted": [
+    "index.csv entry",
+    "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/engrams/real/steph-hinds-founder-growthwise"
+  ],
+  "backup_location": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/backups/steph-hinds-founder-growthwise-20260121-203221",
+  "success": true
+}

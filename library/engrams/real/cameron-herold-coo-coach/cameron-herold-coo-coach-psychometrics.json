@@ -1,0 +1,136 @@
+{
+  "slug": "cameron-herold-coo-coach",
+  "name": "Cameron Herold",
+  "engram_id": "b3856a56-07f2-459f-a37e-98e4923d168c",
+  "generated": "2026-01-09T17:11:43.177711",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 13,
+        "conscientiousness": 11,
+        "extraversion": 15,
+        "agreeableness": 9,
+        "neuroticism": 10
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "High",
+        "extraversion": "Very High",
+        "agreeableness": "Moderate",
+        "neuroticism": "High"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 75,
+        "extraversion": 90,
+        "agreeableness": 50,
+        "neuroticism": 75
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Balanced between extremes",
+        "neuroticism": "Sensitive - feels emotions intensely, prone to worry"
+      },
+      "raw_answers": "1C 2B 3C 4B 5C 6C 7A 8C 9B 10A 11C 12A 13A 14C 15A 16B 17B 18C 19B 20B 21A 22C 23A 24C 25A"
+    },
+    "mbti": {
+      "type": "ENTJ",
+      "type_name": "The Commander",
+      "dimension_scores": {
+        "E_I": {
+          "E": 4,
+          "I": 0
+        },
+        "S_N": {
+          "S": 2,
+          "N": 3
+        },
+        "T_F": {
+          "T": 6,
+          "F": 0
+        },
+        "J_P": {
+          "J": 3,
+          "P": 2
+        }
+      },
+      "raw_answers": "1B 2C 3B 4C 5A 6B 7B 8B 9B 10C 11B 12A 13C 14A 15B 16A 17C 18A 19A 20B"
+    },
+    "enneagram": {
+      "type": 1,
+      "type_name": "The Reformer",
+      "wing": 2,
+      "wing_name": "The Helper",
+      "type_scores": {
+        "1": 9,
+        "2": 9,
+        "3": 6,
+        "4": 9,
+        "5": 9,
+        "6": 9,
+        "7": 7,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "1w2",
+      "raw_answers": "1B 2A 3C 4B 5A 6B 7C 8A 9B 10A 11B 12C 13A 14B 15A"
+    },
+    "clifton": {
+      "top_5": [
+        "Achiever",
+        "Consistency",
+        "Discipline",
+        "Focus",
+        "Command"
+      ],
+      "all_scores": {
+        "Achiever": 3,
+        "Consistency": 3,
+        "Discipline": 3,
+        "Focus": 3,
+        "Command": 3,
+        "Communication": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Woo": 3,
+        "Adaptability": 3,
+        "Developer": 3,
+        "Arranger": 2,
+        "Belief": 2,
+        "Restorative": 2,
+        "Competition": 2,
+        "Maximizer": 2,
+        "Connectedness": 2,
+        "Deliberative": 1,
+        "Responsibility": 1,
+        "Activator": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 4,
+        "Influencing": 1,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1A 2B 3B 4A 5C 6A 7A 8C 9B 10C 11A 12A 13B 14B 15A 16A 17A 18A 19B 20A"
+    }
+  }
+}

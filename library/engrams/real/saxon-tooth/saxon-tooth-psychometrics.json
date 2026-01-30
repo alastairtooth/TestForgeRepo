@@ -1,0 +1,139 @@
+{
+  "slug": "saxon-tooth",
+  "name": "Alastair Saxon Tooth",
+  "engram_id": "f7e2d1a3-8b4c-4e9f-a6d5-c3b2e1f09a87",
+  "generated": "2026-01-09T18:56:04.190920",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 15,
+        "conscientiousness": 13,
+        "extraversion": 15,
+        "agreeableness": 11,
+        "neuroticism": 4
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "High",
+        "extraversion": "Very High",
+        "agreeableness": "Moderate-High",
+        "neuroticism": "Low"
+      },
+      "percentiles": {
+        "openness": 93,
+        "conscientiousness": 84,
+        "extraversion": 92,
+        "agreeableness": 71,
+        "neuroticism": 11
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, intellectual adventure, and abstract thinking. Highly imaginative.",
+        "conscientiousness": "Organized, disciplined, reliable - strong follow-through on commitments",
+        "extraversion": "Highly energised by people - assertive, talkative, thrives in social environments",
+        "agreeableness": "Warm and cooperative but maintains boundaries - direct when needed",
+        "neuroticism": "Emotionally stable and resilient - steady under pressure"
+      },
+      "raw_answers": "USER_REPORTED",
+      "source": "User-reported actual test results (January 2026)"
+    },
+    "mbti": {
+      "type": "ENTJ",
+      "type_name": "The Commander",
+      "dimension_scores": {
+        "E_I": {
+          "E": 3,
+          "I": 0
+        },
+        "S_N": {
+          "S": 1,
+          "N": 2
+        },
+        "T_F": {
+          "T": 8,
+          "F": 0
+        },
+        "J_P": {
+          "J": 4,
+          "P": 1
+        }
+      },
+      "raw_answers": "USER_REPORTED",
+      "source": "User-reported actual test result (January 2026)"
+    },
+    "enneagram": {
+      "type": 3,
+      "type_name": "The Achiever",
+      "wing": 4,
+      "wing_name": "The Individualist",
+      "type_scores": {
+        "1": 9,
+        "2": 7,
+        "3": 10,
+        "4": 9,
+        "5": 9,
+        "6": 7,
+        "7": 9,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "3w4",
+      "raw_answers": "USER_REPORTED",
+      "source": "User-reported actual test result (January 2026)"
+    },
+    "clifton": {
+      "top_5": [
+        "Discipline",
+        "Focus",
+        "Responsibility",
+        "Command",
+        "Communication"
+      ],
+      "all_scores": {
+        "Discipline": 3,
+        "Focus": 3,
+        "Responsibility": 3,
+        "Command": 3,
+        "Communication": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Woo": 3,
+        "Developer": 3,
+        "Achiever": 2,
+        "Arranger": 2,
+        "Belief": 2,
+        "Restorative": 2,
+        "Competition": 2,
+        "Maximizer": 2,
+        "Adaptability": 2,
+        "Consistency": 1,
+        "Deliberative": 1,
+        "Activator": 1,
+        "Connectedness": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 3,
+        "Influencing": 2,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1B 2B 3B 4C 5C 6A 7A 8A 9B 10C 11A 12A 13B 14B 15A 16A 17A 18B 19C 20A"
+    }
+  }
+}

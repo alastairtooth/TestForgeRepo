@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "5b0e4cd53a500c70",
+    "type": "split",
+    "children": [
+      {
+        "id": "16be9713a4febf4e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6e3bc83a998172ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Baroness/Requirements/Pukk-MVP/00-MVP-overview.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00-MVP-overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2c812c1b696e8cfa",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ca87dd6f8bc0ee6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a4ef44b492c98bdc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "57b06aac0e7a57e9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "707b6e6fa8879871",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f3491779179134ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "03728d8759ca4b79",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43aef0a874a7b866",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Baroness/Requirements/Pukk-MVP/00-MVP-overview.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 00-MVP-overview"
+            }
+          },
+          {
+            "id": "fb3cecfe45db7670",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Baroness/Requirements/Pukk-MVP/00-MVP-overview.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 00-MVP-overview"
+            }
+          },
+          {
+            "id": "4f00f383792ac1ad",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f5482819eb75dd81",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e1b94ab21ba0f49d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Baroness/Requirements/Pukk-MVP/00-MVP-overview.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 00-MVP-overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6e3bc83a998172ef",
+  "lastOpenFiles": [
+    "Baroness/Plans/pukk-hardware-assembly-guide.md",
+    "Baroness/Plans/PukkExecutionPlan.md",
+    "Baroness/Plans/pukk-ui-design-brief.md",
+    "Baroness/Artefacts/vivid-vision-2029.md",
+    "Baroness/Requirements/Pukk-MVP/03-ui-requirements.md",
+    "Baroness/Requirements/Pukk-MVP/02-input-requirements.md",
+    "Baroness/Requirements/Pukk-MVP/01-hardware-requirements.md",
+    "Baroness/Requirements/Pukk-MVP/00-MVP-overview.md",
+    "Baroness/Requirements/Pukk-MVP/04-data-persistence.md",
+    "Baroness/Artefacts/ESP32-S3-LCD-3.16-Schematic.pdf",
+    "Baroness/Plans/pukk-mvp-development-plan.md",
+    "Baroness/Plans/PukkExecutionPlan-continuation.md",
+    "Baroness/Requirements/Pukk-MVP/05-could-have-features.md",
+    "Baroness/Requirements/MCP.md",
+    "Baroness/Plans/PukkExecutionPlan",
+    "Baroness/Plans/untitled folder",
+    "Baroness/Plans",
+    "Baroness/untitled folder",
+    "OfficeSpace/08-requirements-outputs.md",
+    "OfficeSpace/07-requirements-meetings.md",
+    "OfficeSpace/06-requirements-chat.md",
+    "OfficeSpace/05-requirements-hiring.md",
+    "OfficeSpace/04-requirements-documents.md",
+    "OfficeSpace/03-requirements-office-pods.md",
+    "OfficeSpace/Assets/OfficeSpace - Brand Guidelines.md",
+    "OfficeSpace/Assets/Brand Guideline.jpeg",
+    "OfficeSpace/02-requirements-authentication.md",
+    "OfficeSpace/Brand Guideline.jpeg",
+    "OfficeSpace/Assets",
+    "OfficeSpace/untitled folder",
+    "OfficeSpace/Generated Image January 13, 2026 - 5_12PM.jpeg",
+    "OfficeSpace/01-high-level-requirements.md",
+    "OfficeSpace",
+    "untitled folder",
+    "Baroness/Requirements/Pukk-MVP/07-question-log.md",
+    "Baroness/Requirements/Pukk-MVP/06-prototype-roadmap.md",
+    "Baroness/Requirements/Pukk-MVP",
+    "Baroness/conversations/2026-01-07_sensor-translation-implementation.md",
+    "Welcome.md"
+  ]
+}

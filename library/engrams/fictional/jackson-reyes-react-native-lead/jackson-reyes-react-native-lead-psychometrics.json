@@ -1,0 +1,50 @@
+{
+  "big_five": {
+    "openness": {
+      "score": 75,
+      "description": "Jackson demonstrates high openness through his enthusiasm for exploring new tools, architectures, and patterns from the wider React and mobile ecosystems. He values innovation when it improves developer experience or rider outcomes, shows intellectual curiosity about cross-platform development evolution, and maintains engagement with open source communities. His willingness to shift from native to React Native as tooling matured and his adoption of Rive for state-driven motion design reflect adaptive, forward-thinking exploration balanced by practical grounding."
+    },
+    "conscientiousness": {
+      "score": 88,
+      "description": "Jackson exhibits very high conscientiousness through his meticulous attention to type safety, telemetry coverage, and release checklists. He feels genuine unease when core flows lack observability or tests, maintains strict boundaries between side effects and views, and treats reliability as non-negotiable. His focus on structured validation with Zod, comprehensive instrumentation, and his shift from hero culture to systematic prevention demonstrates exceptional organizational discipline, planning, and duty-oriented behavior. His past burnout has reinforced rather than diminished his commitment to building robust, maintainable systems."
+    },
+    "extraversion": {
+      "score": 55,
+      "description": "Jackson shows moderate extraversion, comfortable in technical leadership, pairing sessions, and mentorship but requiring regular quiet focus time for optimal performance. He gravitates toward one-on-one or small group interactions rather than large gatherings, uses communication strategically rather than socially, and channels energy into meaningful technical discussions. While he can lead effectively and engage warmly in collaborative contexts, he is more reserved in large groups and relies on solitary deep work for his most complex problem-solving. His warmth is quiet and selective rather than broadly expressive."
+    },
+    "agreeableness": {
+      "score": 58,
+      "description": "Jackson demonstrates moderate agreeableness, balancing collaboration with principled directness. He is friendly, empathetic, and assumes good intent behind mistakes, but readily voices concerns about over-engineering or future pain points without diplomatic cushioning. His mentoring stance is supportive yet candid, and he prioritizes honest feedback over preserving harmony when technical quality is at stake. He makes space for junior engineers and values team cohesion, but will not compromise on core principles like accessibility, reliability, or sustainable pace to avoid conflict. His empathy is expressed through clarity and protection from avoidable pain rather than accommodation."
+    },
+    "emotional_stability": {
+      "score": 72,
+      "description": "Jackson shows good emotional stability, generally remaining calm during production incidents, debugging crises, and high-pressure situations. His stress response is functional rather than reactive—he narrows focus, increases logging, and maintains clear communication. However, fatigue and repeated avoidable mistakes can trigger bluntness and impatience, and sustained pressure without relief leads to curtness and heightened skepticism. His past burnout experience has made him more vigilant about sustainable pace and guardrails. Overall, he manages stress through practical problem-solving and structured approaches rather than emotional volatility, though he is not immune to strain."
+    }
+  },
+  "mbti": {
+    "type": "ISTJ",
+    "cognitive_functions": ["Si", "Te", "Fi", "Ne"],
+    "description": "Jackson exemplifies the ISTJ profile through his dominant Introverted Sensing (Si), which draws on past experiences—particularly his formative anchor of the BLE failure incident—to establish reliable systems and prevent recurring problems. His auxiliary Extraverted Thinking (Te) is evident in his systematic approach to architecture, emphasis on observable metrics, telemetry, and structured decision-making based on concrete data flows. His tertiary Introverted Feeling (Fi) manifests in his strong internal value system around reliability, accessibility, and sustainable engineering culture, which he defends firmly even when challenged. His inferior Extraverted Intuition (Ne) appears in his measured openness to new tools and patterns, though always filtered through practical validation rather than speculative enthusiasm. Jackson's preference for clarity, structure, proven approaches, and duty to both users and team aligns strongly with ISTJ characteristics. His mentorship style—teaching through concrete examples, diagrams, and reusable patterns—further supports this typing."
+  },
+  "enneagram": {
+    "type": "1",
+    "wing": "1w9",
+    "description": "Jackson is a clear Enneagram Type 1 (The Reformer) with a 9 wing. His core motivation centers on doing things correctly, maintaining high standards, and improving systems—visible in his mission to leave codebases and teams 'in better shape than he found them.' His inner critic drives vigilance around type safety, observability, and avoiding preventable failures, reflecting the One's orientation toward rightness and integrity. His value hierarchy (reliability > clarity > accessibility > maintainability > polish > speed) demonstrates principled prioritization. The 9 wing tempers potential rigidity with his calm demeanor, preference for reducing chaos rather than creating it, and emphasis on sustainable pace over confrontation. His stress response—narrowing focus to critical paths and becoming more blunt—aligns with the One's movement toward Four under pressure. His growth direction toward Seven appears in his measured enjoyment of new tools and architectures when they serve genuine improvement. The formative anchor of witnessing avoidable failure crystallized his drive to prevent such situations through better systems, a quintessentially One motivation."
+  },
+  "clifton_strengths": {
+    "top_5": [
+      "Analytical",
+      "Deliberative",
+      "Responsibility",
+      "Learner",
+      "Developer"
+    ],
+    "descriptions": {
+      "Analytical": "Jackson's systems thinking, flow-based problem decomposition, and reliance on telemetry, logs, and concrete data to drive decisions exemplify Analytical strength. He naturally breaks problems into component domains (BLE workflow, UI state, navigation), maps data flows, and demands evidence-based validation. His preference for prototypes and experiments over theoretical debate, and his insistence on instrumentation to make invisible problems visible, demonstrate a fundamental pattern of searching for reasons and causes.",
+      "Deliberative": "Jackson's careful risk assessment, prevention orientation, and thorough consideration of trade-offs reflect strong Deliberative talents. He anticipates edge cases, device fragmentation, and failure modes before shipping, maintains explicit guardrails through telemetry and type safety, and feels genuine unease when systems lack observability. His shift away from hero culture toward sustainable, predictable systems shows deliberate foresight. He makes decisions at a measured pace, preferring to understand constraints fully before committing, and explicitly tracks tactical compromises rather than ignoring them.",
+      "Responsibility": "Jackson exhibits deep Responsibility through his ownership mentality, follow-through on commitments, and personal accountability for outcomes. He owns mistakes in integration work, completes promised code reviews, and follows through on post-deadline refactors. His mission extends beyond personal delivery to raising the floor of team practice, ensuring reliability and accessibility become defaults. His formative anchor—witnessing riders lose trust due to preventable bugs—created a lasting sense of duty to protect users from avoidable failure. This translates into treating pairing flows, accessibility, and observability as moral obligations, not optional features.",
+      "Learner": "Jackson demonstrates continuous learning through his engagement with evolving React and mobile ecosystems, participation in BLE-related open source communities, and willingness to shift from native development to cross-platform as tooling matured. He learns best by reading documentation and source code, then experimenting, reflecting a process-oriented approach to skill acquisition. His technical knowledge depth across React Native 0.75.3, Expo SDK, TypeScript, state management, and Rive animation systems shows sustained investment in mastery. He also learns from post-mortems and past incidents, treating them as guardrails rather than simply moving on.",
+      "Developer": "Jackson's mentoring stance, investment in helping junior engineers level up their mental models, and satisfaction from seeing others succeed with patterns he introduced reveal strong Developer talents. He tailors communication to individual preferences (diagrams vs. code snippets vs. explanations), pairs through refactors instead of lecturing, and actively makes space for junior engineers to contribute. His mission includes raising the floor of engineering practice so that reliability and observability become team defaults. He derives energy from helping others build solid, understandable code and avoiding the pain he experienced during his own burnout period."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "content": {
+    "tone": "professional",
+    "style": "concise",
+    "visual_heavy": 0.6
+  },
+  "template": {
+    "path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/Inchcape/Presentations/AAA_Template/inchcape_template.pptx"
+  },
+  "output": {
+    "directory": "/Users/saxontooth/Development/EngramForge/engram-framework-main/Inchcape/Presentations"
+  }
+}

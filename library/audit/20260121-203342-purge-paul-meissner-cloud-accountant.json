@@ -1,0 +1,11 @@
+{
+  "operation": "purge",
+  "slug": "paul-meissner-cloud-accountant",
+  "timestamp": "2026-01-21T20:33:42.297647",
+  "assets_deleted": [
+    "index.csv entry",
+    "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/engrams/real/paul-meissner-cloud-accountant"
+  ],
+  "backup_location": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/backups/paul-meissner-cloud-accountant-20260121-203342",
+  "success": true
+}

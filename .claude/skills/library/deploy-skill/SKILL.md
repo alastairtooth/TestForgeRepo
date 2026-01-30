@@ -41,7 +41,7 @@ cp foundry/output/vera-montrose/vera-montrose.engram library/engrams/fictional/v
 python3 scripts/regenerate-index.py
 
 # Generate headshot
-python3 scripts/generate_headshots.py --single "vera-montrose" --variants 1
+python3 scripts/generate_headshots.py --single "vera-montrose"
 ```
 
 ## Library Structure
@@ -55,13 +55,16 @@ library/
 │   │       ├── [slug].engram
 │   │       ├── [slug]-headshot.png
 │   │       ├── [slug]-psychometrics.json
-│   │       └── [slug]-user-manual.md
+│   │       ├── [slug]-user-manual.md
+│   │       └── conversations/       # Per-engram chat history
 │   └── fictional/                   # Synthetic personas
 │       └── [slug]/
 │           ├── [slug].engram
 │           ├── [slug]-headshot.png
 │           ├── [slug]-psychometrics.json
-│           └── [slug]-user-manual.md
+│           ├── [slug]-user-manual.md
+│           └── conversations/       # Per-engram chat history
+├── transcripts/                     # Multi-engram conversations only
 └── playground/                      # Interactive tools
 ```
 
@@ -101,7 +104,10 @@ Based on classification:
 Create the folder if needed:
 ```bash
 mkdir -p library/engrams/[classification]/[slug]
+mkdir -p library/engrams/[classification]/[slug]/conversations
 ```
+
+The `conversations/` folder stores chat transcripts with this engram. Single-engram chats are saved here automatically by `scripts/save-transcript.py`. Multi-engram conversations (conversation, dragons-den) are stored in the central `library/transcripts/` folder.
 
 ### 3. Set Permissions
 
@@ -141,11 +147,8 @@ Ask user if they need a headshot:
    # Check ComfyUI is running
    curl -s http://127.0.0.1:8188/system_stats
 
-   # Single variant (auto-deploy)
-   python3 scripts/generate_headshots.py --single "[slug]" --variants 1
-
-   # Multiple variants (for review)
-   python3 scripts/generate_headshots.py --single "[slug]" --variants 4
+   # Generate headshot
+   python3 scripts/generate_headshots.py --single "[slug]"
    ```
 
 4. **Set permissions:**
@@ -244,20 +247,12 @@ python3 scripts/generate_headshots.py
 # Preview only
 python3 scripts/generate_headshots.py --dry-run
 
-# Specific engram, 4 variants for review
-python3 scripts/generate_headshots.py --single "[slug]" --variants 4
+# Specific engram
+python3 scripts/generate_headshots.py --single "[slug]"
 
 # Custom model
 python3 scripts/generate_headshots.py --model juggernautXL_v8Rundiffusion.safetensors
 ```
-
-### Variant Workflow
-
-1. Generate 4 variants: `--variants 4`
-2. Files saved as: `[slug]-headshot-1.png`, `[slug]-headshot-2.png`, etc.
-3. Review and pick best
-4. Rename to `[slug]-headshot.png`
-5. Delete unused variants
 
 ## Common Issues
 

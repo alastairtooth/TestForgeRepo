@@ -1,0 +1,136 @@
+{
+  "slug": "andrey-belomutskiy-open-source-ecu-engineer",
+  "name": "Andrey Belomutskiy",
+  "engram_id": "37a45e7c-0bce-4889-80bc-2541bd75f930",
+  "generated": "2026-01-14T16:33:26.756257",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 13,
+        "conscientiousness": 14,
+        "extraversion": 9,
+        "agreeableness": 8,
+        "neuroticism": 7
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "Very High",
+        "extraversion": "Moderate",
+        "agreeableness": "Moderate",
+        "neuroticism": "Moderate"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 90,
+        "extraversion": 50,
+        "agreeableness": 50,
+        "neuroticism": 50
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Balanced between extremes",
+        "agreeableness": "Balanced between extremes",
+        "neuroticism": "Balanced between extremes"
+      },
+      "raw_answers": "1A 2A 3C 4A 5B 6C 7B 8B 9B 10A 11C 12B 13A 14A 15B 16B 17B 18B 19C 20A 21C 22B 23B 24A 25B"
+    },
+    "mbti": {
+      "type": "ISTJ",
+      "type_name": "The Logistician",
+      "dimension_scores": {
+        "E_I": {
+          "E": 0,
+          "I": 3
+        },
+        "S_N": {
+          "S": 3,
+          "N": 0
+        },
+        "T_F": {
+          "T": 8,
+          "F": 0
+        },
+        "J_P": {
+          "J": 3,
+          "P": 2
+        }
+      },
+      "raw_answers": "1A 2C 3B 4C 5A 6B 7C 8A 9B 10A 11A 12C 13A 14A 15B 16A 17A 18A 19A 20A"
+    },
+    "enneagram": {
+      "type": 3,
+      "type_name": "The Achiever",
+      "wing": 2,
+      "wing_name": "The Helper",
+      "type_scores": {
+        "1": 7,
+        "2": 7,
+        "3": 10,
+        "4": 6,
+        "5": 9,
+        "6": 7,
+        "7": 9,
+        "8": 8,
+        "9": 8
+      },
+      "full_type": "3w2",
+      "raw_answers": "1C 2C 3A 4C 5A 6B 7A 8B 9B 10B 11B 12A 13C 14B 15C"
+    },
+    "clifton": {
+      "top_5": [
+        "Discipline",
+        "Responsibility",
+        "Activator",
+        "Maximizer",
+        "Significance"
+      ],
+      "all_scores": {
+        "Discipline": 3,
+        "Responsibility": 3,
+        "Activator": 3,
+        "Maximizer": 3,
+        "Significance": 3,
+        "Arranger": 2,
+        "Consistency": 2,
+        "Focus": 2,
+        "Restorative": 2,
+        "Communication": 2,
+        "Competition": 2,
+        "Self-Assurance": 2,
+        "Adaptability": 2,
+        "Connectedness": 2,
+        "Developer": 2,
+        "Achiever": 1,
+        "Belief": 1,
+        "Deliberative": 1,
+        "Command": 1,
+        "Woo": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Influencing",
+      "domain_distribution": {
+        "Executing": 2,
+        "Influencing": 3,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1C 2B 3C 4B 5C 6A 7B 8A 9B 10A 11C 12B 13B 14A 15B 16A 17C 18B 19B 20B"
+    }
+  }
+}

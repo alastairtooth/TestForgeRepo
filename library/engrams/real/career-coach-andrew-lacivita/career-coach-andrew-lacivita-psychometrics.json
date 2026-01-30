@@ -1,0 +1,136 @@
+{
+  "slug": "career-coach-andrew-lacivita",
+  "name": "Andrew LaCivita",
+  "engram_id": "85c62167-cba1-442d-9b14-e4bff462bac3",
+  "generated": "2026-01-07T13:38:11.065428",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 13,
+        "conscientiousness": 14,
+        "extraversion": 13,
+        "agreeableness": 12,
+        "neuroticism": 8
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "Very High",
+        "extraversion": "Very High",
+        "agreeableness": "High",
+        "neuroticism": "Moderate"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 90,
+        "extraversion": 90,
+        "agreeableness": 75,
+        "neuroticism": 50
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Peacemaker - trusting, helpful, values harmony",
+        "neuroticism": "Balanced between extremes"
+      },
+      "raw_answers": "1B 2A 3C 4A 5A 6C 7B 8B 9B 10A 11B 12A 13A 14A 15A 16B 17B 18C 19B 20B 21C 22B 23A 24B 25A"
+    },
+    "mbti": {
+      "type": "ISTJ",
+      "type_name": "The Logistician",
+      "dimension_scores": {
+        "E_I": {
+          "E": 1,
+          "I": 3
+        },
+        "S_N": {
+          "S": 5,
+          "N": 0
+        },
+        "T_F": {
+          "T": 6,
+          "F": 0
+        },
+        "J_P": {
+          "J": 5,
+          "P": 0
+        }
+      },
+      "raw_answers": "1A 2A 3B 4C 5A 6B 7A 8A 9B 10C 11C 12C 13A 14A 15A 16A 17A 18A 19A 20C"
+    },
+    "enneagram": {
+      "type": 3,
+      "type_name": "The Achiever",
+      "wing": 2,
+      "wing_name": "The Helper",
+      "type_scores": {
+        "1": 7,
+        "2": 9,
+        "3": 10,
+        "4": 6,
+        "5": 8,
+        "6": 7,
+        "7": 9,
+        "8": 8,
+        "9": 8
+      },
+      "full_type": "3w2",
+      "raw_answers": "1C 2A 3A 4C 5B 6B 7A 8B 9B 10B 11B 12A 13C 14B 15C"
+    },
+    "clifton": {
+      "top_5": [
+        "Arranger",
+        "Discipline",
+        "Restorative",
+        "Command",
+        "Communication"
+      ],
+      "all_scores": {
+        "Arranger": 3,
+        "Discipline": 3,
+        "Restorative": 3,
+        "Command": 3,
+        "Communication": 3,
+        "Maximizer": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Woo": 3,
+        "Developer": 3,
+        "Achiever": 2,
+        "Belief": 2,
+        "Responsibility": 2,
+        "Activator": 2,
+        "Competition": 2,
+        "Adaptability": 2,
+        "Consistency": 1,
+        "Deliberative": 1,
+        "Focus": 1,
+        "Connectedness": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 3,
+        "Influencing": 2,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1B 2A 3B 4C 5C 6A 7C 8B 9A 10B 11A 12A 13B 14A 15A 16A 17A 18B 19C 20A"
+    }
+  }
+}

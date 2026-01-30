@@ -1,0 +1,136 @@
+{
+  "slug": "alex-hormozi-business-strategist",
+  "name": "Alex Hormozi",
+  "engram_id": "1b72c924-eeea-45f7-9ffd-57158afacf80",
+  "generated": "2026-01-29T13:50:17.672523",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 9,
+        "conscientiousness": 15,
+        "extraversion": 15,
+        "agreeableness": 7,
+        "neuroticism": 6
+      },
+      "levels": {
+        "openness": "Moderate",
+        "conscientiousness": "Very High",
+        "extraversion": "Very High",
+        "agreeableness": "Moderate",
+        "neuroticism": "Moderate"
+      },
+      "percentiles": {
+        "openness": 50,
+        "conscientiousness": 90,
+        "extraversion": 90,
+        "agreeableness": 50,
+        "neuroticism": 50
+      },
+      "interpretations": {
+        "openness": "Balanced between extremes",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Balanced between extremes",
+        "neuroticism": "Balanced between extremes"
+      },
+      "raw_answers": "1C 2A 3C 4C 5C 6C 7C 8C 9B 10B 11C 12A 13A 14A 15A 16B 17A 18C 19C 20B 21C 22C 23B 24A 25A"
+    },
+    "mbti": {
+      "type": "ENTJ",
+      "type_name": "The Commander",
+      "dimension_scores": {
+        "E_I": {
+          "E": 4,
+          "I": 0
+        },
+        "S_N": {
+          "S": 1,
+          "N": 1
+        },
+        "T_F": {
+          "T": 9,
+          "F": 0
+        },
+        "J_P": {
+          "J": 6,
+          "P": 0
+        }
+      },
+      "raw_answers": "1B 2C 3B 4A 5A 6B 7A 8B 9B 10C 11A 12C 13C 14A 15C 16A 17A 18A 19A 20B"
+    },
+    "enneagram": {
+      "type": 3,
+      "type_name": "The Achiever",
+      "wing": 2,
+      "wing_name": "The Helper",
+      "type_scores": {
+        "1": 9,
+        "2": 9,
+        "3": 10,
+        "4": 8,
+        "5": 8,
+        "6": 7,
+        "7": 9,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "3w2",
+      "raw_answers": "1B 2A 3A 4C 5B 6B 7A 8A 9B 10A 11B 12A 13A 14B 15C"
+    },
+    "clifton": {
+      "top_5": [
+        "Achiever",
+        "Discipline",
+        "Focus",
+        "Responsibility",
+        "Command"
+      ],
+      "all_scores": {
+        "Achiever": 3,
+        "Discipline": 3,
+        "Focus": 3,
+        "Responsibility": 3,
+        "Command": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Woo": 3,
+        "Adaptability": 3,
+        "Developer": 3,
+        "Arranger": 2,
+        "Belief": 2,
+        "Consistency": 2,
+        "Restorative": 2,
+        "Communication": 2,
+        "Competition": 2,
+        "Maximizer": 2,
+        "Connectedness": 2,
+        "Deliberative": 1,
+        "Activator": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 4,
+        "Influencing": 1,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1A 2B 3B 4B 5C 6A 7A 8A 9B 10C 11A 12B 13B 14B 15A 16A 17A 18A 19B 20A"
+    }
+  }
+}

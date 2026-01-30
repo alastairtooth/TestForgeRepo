@@ -1,0 +1,28 @@
+{
+  "slug": "bunnie-huang-hardware-hacker",
+  "classification": "REAL",
+  "timestamp": "20260120-214741",
+  "source_path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/engrams/real/bunnie-huang-hardware-hacker",
+  "backup_path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/backups/bunnie-huang-hardware-hacker-20260120-214741",
+  "assets": [
+    "bunnie-huang-hardware-hacker-user-manual.md",
+    "HEADSHOT_NEEDED.md",
+    "bunnie-huang-hardware-hacker-psychometrics.json",
+    "bunnie-huang-hardware-hacker.engram",
+    "index-entry.json"
+  ],
+  "index_entry": {
+    "slug": "bunnie-huang-hardware-hacker",
+    "name": "Andrew 'bunnie' Huang",
+    "sex": "M",
+    "age": "50",
+    "role": "Hardware Hacker",
+    "workplace": "Baroness Moto Co",
+    "residence": "Singapore",
+    "nationality": "American",
+    "classification": "REAL",
+    "mbti": "ISTP",
+    "el_rating": "EL99",
+    "skills": "Hardware reverse engineering and security analysis; Open source hardware design and licensing; PCB design and embedded systems; FPGA development and soft-core processors; Supply chain security and counterfeit detection; Manufacturing in Shenzhen and Chinese electronics markets; HDCP, DRM, and copy protection systems; Startup hardware product development"
+  }
+}

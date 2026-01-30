@@ -1,0 +1,27 @@
+{
+  "slug": "paul-meissner-cloud-accountant",
+  "classification": "REAL",
+  "timestamp": "20260121-203342",
+  "source_path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/engrams/real/paul-meissner-cloud-accountant",
+  "backup_path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/backups/paul-meissner-cloud-accountant-20260121-203342",
+  "assets": [
+    "paul-meissner-cloud-accountant-psychometrics.json",
+    "paul-meissner-cloud-accountant.engram",
+    "paul-meissner-cloud-accountant-user-manual.md",
+    "index-entry.json"
+  ],
+  "index_entry": {
+    "slug": "paul-meissner-cloud-accountant",
+    "name": "Paul Meissner",
+    "sex": "M",
+    "age": "47",
+    "role": "Cloud Accountant",
+    "workplace": "5ways Group",
+    "residence": "Melbourne, Australia",
+    "nationality": "Australian",
+    "classification": "REAL",
+    "mbti": "",
+    "el_rating": "",
+    "skills": "Xero platform (8+ years, Partner Advisory Council level); Cloud accounting practice transformation; Fixed-price service packaging; Australian tax compliance and BAS; Client onboarding and migration (Click2Convert experience); Practice management systems and workflows; Podcast production and audience building; Accountant education and training (Freedom Accounting System); MYOB and QuickBooks to Xero migration; Client communication frameworks"
+  }
+}

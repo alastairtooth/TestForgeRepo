@@ -150,6 +150,33 @@ def save_dragons_den(args) -> str:
     return filename, content
 
 
+def find_engram_folder(project_root: Path, slug: str) -> Path | None:
+    """Find the engram folder for a given slug.
+
+    Searches both real/ and fictional/ directories.
+    Returns None if engram not found.
+    """
+    engrams_dir = project_root / "library" / "engrams"
+
+    # Check both real and fictional
+    for category in ["real", "fictional"]:
+        category_dir = engrams_dir / category
+        if not category_dir.exists():
+            continue
+
+        # Look for folder matching slug (exact or partial match)
+        for folder in category_dir.iterdir():
+            if folder.is_dir():
+                # Exact match
+                if folder.name == slug:
+                    return folder
+                # Partial match (slug might be truncated)
+                if folder.name.startswith(slug) or slug.startswith(folder.name):
+                    return folder
+
+    return None
+
+
 def main():
     parser = argparse.ArgumentParser(description="Save chat transcripts")
     parser.add_argument("--type", "-t", required=True,
@@ -183,38 +210,75 @@ def main():
     if args.content == "-":
         args.content = sys.stdin.read()
 
-    # Determine output directory
+    # Determine output directories
     script_dir = Path(__file__).resolve().parent
     project_root = script_dir.parent
-    transcripts_dir = project_root / "library" / "transcripts"
-    transcripts_dir.mkdir(parents=True, exist_ok=True)
+    central_transcripts_dir = project_root / "library" / "transcripts"
+    central_transcripts_dir.mkdir(parents=True, exist_ok=True)
 
     # Generate filename and content based on type
     if args.type == "chat":
         if not args.engram:
             parser.error("--engram required for chat type")
         filename, content = save_chat(args)
+
+        # Single-engram chats go to the engram's conversations/ folder
+        slug = sanitize_filename(args.engram)
+        engram_folder = find_engram_folder(project_root, slug)
+
+        if engram_folder:
+            output_dir = engram_folder / "conversations"
+            output_dir.mkdir(parents=True, exist_ok=True)
+            relative_path = output_dir.relative_to(project_root) / filename
+        else:
+            # Engram not in library - fall back to central
+            output_dir = central_transcripts_dir
+            relative_path = Path("library/transcripts") / filename
+            print(f"Warning: Engram '{args.engram}' not found in library, saving to central transcripts/",
+                  file=sys.stderr)
+
     elif args.type == "conversation":
         if not args.engrams:
             parser.error("--engrams required for conversation type")
         filename, content = save_conversation(args)
+        # Multi-engram conversations go to central folder
+        output_dir = central_transcripts_dir
+        relative_path = Path("library/transcripts") / filename
+
     elif args.type == "interview":
         if not args.candidate or not args.interviewer:
             parser.error("--candidate and --interviewer required for interview type")
         filename, content = save_interview(args)
+
+        # Interview transcripts go to the candidate's folder
+        slug = sanitize_filename(args.candidate)
+        engram_folder = find_engram_folder(project_root, slug)
+
+        if engram_folder:
+            output_dir = engram_folder / "conversations"
+            output_dir.mkdir(parents=True, exist_ok=True)
+            relative_path = output_dir.relative_to(project_root) / filename
+        else:
+            output_dir = central_transcripts_dir
+            relative_path = Path("library/transcripts") / filename
+            print(f"Warning: Engram '{args.candidate}' not found in library, saving to central transcripts/",
+                  file=sys.stderr)
+
     elif args.type == "dragons-den":
         if not args.pitcher:
             parser.error("--pitcher required for dragons-den type")
         filename, content = save_dragons_den(args)
+        # Multi-engram scenarios go to central folder
+        output_dir = central_transcripts_dir
+        relative_path = Path("library/transcripts") / filename
 
     # Save file
-    filepath = transcripts_dir / filename
+    filepath = output_dir / filename
     with open(filepath, "w", encoding="utf-8") as f:
         f.write(content)
 
     # Output path (relative to project root)
-    filepath.relative_to(project_root)
-    print(f"library/transcripts/{filename}")
+    print(str(relative_path))
 
 
 if __name__ == "__main__":

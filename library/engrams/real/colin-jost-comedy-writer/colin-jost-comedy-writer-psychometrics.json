@@ -1,0 +1,136 @@
+{
+  "slug": "colin-jost-comedy-writer",
+  "name": "Colin Jost",
+  "engram_id": "1c53caf4-9ad6-434b-9853-c5e0fa3bb3f4",
+  "generated": "2026-01-14T14:19:48.222243",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 13,
+        "conscientiousness": 13,
+        "extraversion": 9,
+        "agreeableness": 10,
+        "neuroticism": 13
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "Very High",
+        "extraversion": "Moderate",
+        "agreeableness": "High",
+        "neuroticism": "Very High"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 90,
+        "extraversion": 50,
+        "agreeableness": 75,
+        "neuroticism": 90
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Balanced between extremes",
+        "agreeableness": "Peacemaker - trusting, helpful, values harmony",
+        "neuroticism": "Sensitive - feels emotions intensely, prone to worry"
+      },
+      "raw_answers": "1B 2B 3A 4A 5B 6C 7B 8A 9A 10B 11B 12B 13A 14C 15A 16B 17B 18B 19B 20A 21C 22A 23B 24A 25B"
+    },
+    "mbti": {
+      "type": "ISFJ",
+      "type_name": "The Defender",
+      "dimension_scores": {
+        "E_I": {
+          "E": 0,
+          "I": 3
+        },
+        "S_N": {
+          "S": 5,
+          "N": 1
+        },
+        "T_F": {
+          "T": 3,
+          "F": 3
+        },
+        "J_P": {
+          "J": 4,
+          "P": 1
+        }
+      },
+      "raw_answers": "1A 2A 3B 4A 5B 6A 7C 8A 9B 10B 11C 12B 13A 14B 15A 16A 17A 18C 19B 20C"
+    },
+    "enneagram": {
+      "type": 1,
+      "type_name": "The Reformer",
+      "wing": 9,
+      "wing_name": "The Peacemaker",
+      "type_scores": {
+        "1": 9,
+        "2": 7,
+        "3": 8,
+        "4": 6,
+        "5": 8,
+        "6": 8,
+        "7": 9,
+        "8": 8,
+        "9": 8
+      },
+      "full_type": "1w9",
+      "raw_answers": "1A 2C 3B 4C 5B 6A 7A 8B 9B 10B 11B 12B 13C 14B 15C"
+    },
+    "clifton": {
+      "top_5": [
+        "Achiever",
+        "Focus",
+        "Responsibility",
+        "Restorative",
+        "Activator"
+      ],
+      "all_scores": {
+        "Achiever": 3,
+        "Focus": 3,
+        "Responsibility": 3,
+        "Restorative": 3,
+        "Activator": 3,
+        "Maximizer": 3,
+        "Developer": 3,
+        "Consistency": 2,
+        "Discipline": 2,
+        "Communication": 2,
+        "Self-Assurance": 2,
+        "Adaptability": 2,
+        "Arranger": 1,
+        "Belief": 1,
+        "Deliberative": 1,
+        "Command": 1,
+        "Competition": 1,
+        "Significance": 1,
+        "Woo": 1,
+        "Connectedness": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 4,
+        "Influencing": 1,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1A 2C 3C 4B 5C 6B 7A 8A 9A 10A 11C 12B 13C 14A 15B 16C 17C 18B 19C 20A"
+    }
+  }
+}

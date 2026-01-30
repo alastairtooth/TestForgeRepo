@@ -15,15 +15,10 @@ Usage:
     ./generate-headshots.py --single "name"    # Generate for specific engram
     ./generate-headshots.py --list-missing     # List engrams needing descriptions
 
-Variant generation (recommended workflow):
-    ./generate-headshots.py --variants 4       # Generate 4 variants per engram
-    # Files saved as: [slug]-headshot-1.png, [slug]-headshot-2.png, etc.
-    # Pick best variant and rename to [slug]-headshot.png
-
 Options:
     --variants N     Number of variants per engram (default: 1)
     --seed-mode      hash = reproducible seeds, random = new seeds (default: hash)
-    --model NAME     Checkpoint filename (default: juggernautXL_v8Rundiffusion.safetensors)
+    --model NAME     Checkpoint filename (default: juggernautXL_ragnarokBy.safetensors)
     --gen-size N     Generation size, square (default: 1024)
     --out-size N     Output size after downscale (default: 512)
     --steps N        Sampling steps (auto: 32 for Pony, 25 otherwise)
@@ -38,11 +33,11 @@ Model-specific behaviour:
     - Uses expanded negative prompt to counter beauty/background drift
     - Appends background lock phrase to positive prompt
 
-Example - 4 variants at 1024, downscaled to 512:
-    ./generate-headshots.py --variants 4 --seed-mode hash --gen-size 1024 --out-size 512
+Example - single engram:
+    ./generate-headshots.py --single "adrian"
 
-Example - single engram, 3 variants:
-    ./generate-headshots.py --single "adrian" --variants 3
+Example - custom model and size:
+    ./generate-headshots.py --model juggernautXL_v8Rundiffusion.safetensors --gen-size 1024 --out-size 512
 """
 
 from __future__ import annotations
@@ -767,7 +762,7 @@ def main() -> None:
     parser.add_argument("--list-missing", action="store_true", help="List engrams needing portrait prompts")
     parser.add_argument("--variants", type=int, default=1, help="Number of variants to generate per engram")
     parser.add_argument("--seed-mode", choices=["hash", "random"], default="hash", help="Seed mode: hash for reproducible, random for new seeds")
-    parser.add_argument("--model", type=str, default="juggernautXL_v8Rundiffusion.safetensors", help="Checkpoint filename in ComfyUI models/checkpoints")
+    parser.add_argument("--model", type=str, default="juggernautXL_ragnarokBy.safetensors", help="Checkpoint filename in ComfyUI models/checkpoints")
     parser.add_argument("--gen-size", type=int, default=1024, help="Square generation size (width=height), e.g. 768 or 1024")
     parser.add_argument("--out-size", type=int, default=512, help="Square output size after downscaling (default 512)")
     parser.add_argument("--steps", type=int, default=None, help="Sampling steps (auto: 32 for Pony, 25 otherwise)")

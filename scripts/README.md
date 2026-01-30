@@ -75,14 +75,12 @@ Generates headshot images using ComfyUI API.
 python3 scripts/generate_headshots.py              # Generate all missing
 python3 scripts/generate_headshots.py --dry-run    # Preview only
 python3 scripts/generate_headshots.py --single "name"  # Single engram
-python3 scripts/generate_headshots.py --variants 4     # Multiple variants
 ```
 
 **Key options:**
 - `--model NAME` - Checkpoint file (default: juggernautXL)
 - `--gen-size N` - Generation size (default: 1024)
 - `--out-size N` - Output size after downscale (default: 512)
-- `--variants N` - Number of variants per engram
 - `--seed-mode hash|random` - Reproducible or random seeds
 
 Reads portrait prompts from `foundry/output/[slug]/artifacts/03-portrait-prompt.md`.

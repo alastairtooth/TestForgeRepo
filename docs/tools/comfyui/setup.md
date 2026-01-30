@@ -117,7 +117,7 @@ Verify your setup:
 curl http://localhost:8188/system_stats
 
 # Generate a test headshot
-python3 scripts/generate_headshots.py --single "emily-hughes-junior-office-administrator" --variants 1
+python3 scripts/generate_headshots.py --single "emily-hughes-junior-office-administrator"
 ```
 
 ## Troubleshooting

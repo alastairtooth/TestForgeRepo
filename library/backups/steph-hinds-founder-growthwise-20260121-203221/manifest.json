@@ -1,0 +1,27 @@
+{
+  "slug": "steph-hinds-founder-growthwise",
+  "classification": "REAL",
+  "timestamp": "20260121-203221",
+  "source_path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/engrams/real/steph-hinds-founder-growthwise",
+  "backup_path": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/backups/steph-hinds-founder-growthwise-20260121-203221",
+  "assets": [
+    "steph-hinds-founder-growthwise-psychometrics.json",
+    "steph-hinds-founder-growthwise-user-manual.md",
+    "steph-hinds-founder-growthwise.engram",
+    "index-entry.json"
+  ],
+  "index_entry": {
+    "slug": "steph-hinds-founder-growthwise",
+    "name": "Steph Hinds",
+    "sex": "F",
+    "age": "45",
+    "role": "Founder and Head Ninja at Growthwise",
+    "workplace": " General Partner at Melt Ventures",
+    "residence": "Growthwise",
+    "nationality": " Melt Ventures",
+    "classification": "Newcastle, Australia",
+    "mbti": "Australian",
+    "el_rating": "REAL",
+    "skills": "INTJ"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "steven-bartlett-social-entrepreneur",
+  "name": "Steven Cliff Bartlett",
+  "engram_id": "30a2bce5-e897-43db-8f44-43d8787fd9f9",
+  "generated": "2025-12-29T21:42:43.599520",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 15,
+        "conscientiousness": 15,
+        "extraversion": 15,
+        "agreeableness": 6,
+        "neuroticism": 11
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "Very High",
+        "extraversion": "Very High",
+        "agreeableness": "Moderate",
+        "neuroticism": "High"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 90,
+        "extraversion": 90,
+        "agreeableness": 50,
+        "neuroticism": 75
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Balanced between extremes",
+        "neuroticism": "Sensitive - feels emotions intensely, prone to worry"
+      },
+      "raw_answers": "1C 2A 3B 4A 5C 6C 7A 8C 9B 10A 11C 12A 13A 14B 15A 16A 17A 18C 19C 20A 21C 22B 23B 24C 25A"
+    },
+    "mbti": {
+      "type": "ENTP",
+      "type_name": "The Debater",
+      "dimension_scores": {
+        "E_I": {
+          "E": 3,
+          "I": 0
+        },
+        "S_N": {
+          "S": 1,
+          "N": 6
+        },
+        "T_F": {
+          "T": 3,
+          "F": 1
+        },
+        "J_P": {
+          "J": 2,
+          "P": 3
+        }
+      },
+      "raw_answers": "1B 2B 3B 4C 5B 6B 7C 8B 9C 10B 11B 12A 13B 14A 15B 16A 17C 18B 19A 20C"
+    },
+    "enneagram": {
+      "type": 6,
+      "type_name": "The Loyalist",
+      "wing": 5,
+      "wing_name": "The Investigator",
+      "type_scores": {
+        "1": 9,
+        "2": 9,
+        "3": 6,
+        "4": 8,
+        "5": 8,
+        "6": 10,
+        "7": 7,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "6w5",
+      "raw_answers": "1B 2A 3C 4C 5B 6A 7C 8A 9B 10A 11B 12C 13A 14B 15A"
+    },
+    "clifton": {
+      "top_5": [
+        "Consistency",
+        "Responsibility",
+        "Command",
+        "Communication",
+        "Maximizer"
+      ],
+      "all_scores": {
+        "Consistency": 3,
+        "Responsibility": 3,
+        "Command": 3,
+        "Communication": 3,
+        "Maximizer": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Woo": 3,
+        "Developer": 3,
+        "Arranger": 2,
+        "Belief": 2,
+        "Deliberative": 2,
+        "Discipline": 2,
+        "Restorative": 2,
+        "Activator": 2,
+        "Competition": 2,
+        "Connectedness": 2,
+        "Achiever": 1,
+        "Focus": 1,
+        "Adaptability": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Influencing",
+      "domain_distribution": {
+        "Executing": 2,
+        "Influencing": 3,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1C 2B 3B 4A 5B 6B 7C 8A 9B 10B 11A 12A 13B 14A 15A 16A 17A 18C 19B 20A"
+    }
+  }
+}

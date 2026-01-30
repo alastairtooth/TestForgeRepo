@@ -238,14 +238,14 @@ When the model name contains "pony", the script automatically:
 **Basic usage (auto-defaults apply):**
 
 ```bash
-./generate_headshots.py --model ponyRealismByStableYogi_v50.safetensors --variants 4
+./generate_headshots.py --model ponyRealismByStableYogi_v50.safetensors
 ```
 
 **Override specific settings if needed:**
 
 ```bash
 ./generate_headshots.py --model ponyRealismByStableYogi_v50.safetensors \
-    --cfg 5.0 --steps 36 --variants 4
+    --cfg 5.0 --steps 36
 ```
 
 The script displays which settings are being used:

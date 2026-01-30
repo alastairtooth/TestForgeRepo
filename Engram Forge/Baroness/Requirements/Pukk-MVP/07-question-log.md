@@ -1,0 +1,4 @@
+- 02-input-requirements - 2.3 Engine Configuration - RPM Calculation - What is the tachometer calculation for 6 Cylinder bike?  It is missing
+- 03-ui-requirements - 2 Display Layout - This hasn't been confirmed and will be undertaken by a designer
+- 05-could-have-features - I've updated some of the prioritisation of features and also changed the language.  I would like us to think of the could have features like in MoSCoW prioritisation.  Deliver all Must Have's as essential items, then move to Should have's if we're ahead of schedule, and lastly Could Have's
+- 05-Could-have-features - bluetooth connectivity is complex but should be prioritised as it will allow for simpler firmware updates in future.  This is important as the device will be mounted to the bike so can't be easily taken off, and sending updates via bluetooth is a simple process.

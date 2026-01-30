@@ -1,0 +1,11 @@
+{
+  "operation": "purge",
+  "slug": "bunnie-huang-hardware-hacker",
+  "timestamp": "2026-01-20T21:47:41.708853",
+  "assets_deleted": [
+    "index.csv entry",
+    "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/engrams/real/bunnie-huang-hardware-hacker"
+  ],
+  "backup_location": "/Users/saxontooth/Development/EngramForge/engram-framework-main/library/backups/bunnie-huang-hardware-hacker-20260120-214741",
+  "success": true
+}

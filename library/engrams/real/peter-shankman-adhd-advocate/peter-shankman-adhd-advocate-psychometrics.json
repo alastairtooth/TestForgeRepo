@@ -1,0 +1,136 @@
+{
+  "slug": "peter-shankman-adhd-advocate",
+  "name": "Peter Shankman",
+  "engram_id": "aee5317d-3cd8-4ef6-8124-0dee3aedd42e",
+  "generated": "2026-01-09T17:52:57.171797",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 15,
+        "conscientiousness": 8,
+        "extraversion": 15,
+        "agreeableness": 10,
+        "neuroticism": 9
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "Moderate",
+        "extraversion": "Very High",
+        "agreeableness": "High",
+        "neuroticism": "Moderate"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 50,
+        "extraversion": 90,
+        "agreeableness": 75,
+        "neuroticism": 50
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Balanced between extremes",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Peacemaker - trusting, helpful, values harmony",
+        "neuroticism": "Balanced between extremes"
+      },
+      "raw_answers": "1C 2C 3C 4A 5C 6C 7A 8C 9B 10A 11B 12A 13B 14B 15A 16B 17C 18C 19B 20A 21A 22C 23A 24C 25A"
+    },
+    "mbti": {
+      "type": "ENFP",
+      "type_name": "The Campaigner",
+      "dimension_scores": {
+        "E_I": {
+          "E": 3,
+          "I": 0
+        },
+        "S_N": {
+          "S": 1,
+          "N": 6
+        },
+        "T_F": {
+          "T": 2,
+          "F": 2
+        },
+        "J_P": {
+          "J": 2,
+          "P": 3
+        }
+      },
+      "raw_answers": "1B 2B 3B 4C 5C 6C 7B 8B 9C 10B 11B 12A 13B 14A 15B 16C 17C 18B 19A 20B"
+    },
+    "enneagram": {
+      "type": 6,
+      "type_name": "The Loyalist",
+      "wing": 5,
+      "wing_name": "The Investigator",
+      "type_scores": {
+        "1": 9,
+        "2": 9,
+        "3": 6,
+        "4": 9,
+        "5": 8,
+        "6": 10,
+        "7": 7,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "6w5",
+      "raw_answers": "1B 2A 3C 4B 5B 6A 7C 8A 9B 10A 11B 12C 13A 14B 15A"
+    },
+    "clifton": {
+      "top_5": [
+        "Achiever",
+        "Consistency",
+        "Restorative",
+        "Command",
+        "Communication"
+      ],
+      "all_scores": {
+        "Achiever": 3,
+        "Consistency": 3,
+        "Restorative": 3,
+        "Command": 3,
+        "Communication": 3,
+        "Maximizer": 3,
+        "Self-Assurance": 3,
+        "Significance": 3,
+        "Woo": 3,
+        "Developer": 3,
+        "Arranger": 2,
+        "Belief": 2,
+        "Activator": 2,
+        "Competition": 2,
+        "Connectedness": 2,
+        "Deliberative": 1,
+        "Discipline": 1,
+        "Focus": 1,
+        "Responsibility": 1,
+        "Adaptability": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 3,
+        "Influencing": 2,
+        "Relationship Building": 0,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1A 2B 3B 4A 5C 6C 7C 8C 9A 10B 11A 12A 13B 14A 15A 16A 17A 18C 19B 20A"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "jon-manning",
+  "name": "Jon Manning",
+  "engram_id": "f4b8c2d6-9e7a-4b3f-8c1d-5a9b3e2f7d4c",
+  "generated": "2026-01-07T17:12:39.531221",
+  "source": "psychometric_test",
+  "model": "google/gemini-3-flash-preview",
+  "tests": {
+    "bigfive": {
+      "scores": {
+        "openness": 13,
+        "conscientiousness": 13,
+        "extraversion": 12,
+        "agreeableness": 7,
+        "neuroticism": 9
+      },
+      "levels": {
+        "openness": "Very High",
+        "conscientiousness": "Very High",
+        "extraversion": "High",
+        "agreeableness": "Moderate",
+        "neuroticism": "Moderate"
+      },
+      "percentiles": {
+        "openness": 90,
+        "conscientiousness": 90,
+        "extraversion": 75,
+        "agreeableness": 50,
+        "neuroticism": 50
+      },
+      "interpretations": {
+        "openness": "Explorer - loves new ideas, art, and abstract thinking",
+        "conscientiousness": "Organized, disciplined, reliable - may struggle to relax",
+        "extraversion": "Seeks stimulation, assertive, talkative - needs people to recharge",
+        "agreeableness": "Balanced between extremes",
+        "neuroticism": "Balanced between extremes"
+      },
+      "raw_answers": "1B 2B 3C 4A 5C 6C 7B 8B 9B 10A 11C 12A 13A 14A 15A 16B 17B 18C 19C 20B 21C 22B 23B 24C 25B"
+    },
+    "mbti": {
+      "type": "INTJ",
+      "type_name": "The Architect",
+      "dimension_scores": {
+        "E_I": {
+          "E": 1,
+          "I": 2
+        },
+        "S_N": {
+          "S": 1,
+          "N": 3
+        },
+        "T_F": {
+          "T": 7,
+          "F": 0
+        },
+        "J_P": {
+          "J": 5,
+          "P": 0
+        }
+      },
+      "raw_answers": "1C 2C 3B 4C 5A 6B 7A 8B 9B 10C 11A 12A 13B 14A 15C 16A 17A 18A 19A 20A"
+    },
+    "enneagram": {
+      "type": 3,
+      "type_name": "The Achiever",
+      "wing": 2,
+      "wing_name": "The Helper",
+      "type_scores": {
+        "1": 9,
+        "2": 8,
+        "3": 10,
+        "4": 8,
+        "5": 9,
+        "6": 7,
+        "7": 9,
+        "8": 9,
+        "9": 8
+      },
+      "full_type": "3w2",
+      "raw_answers": "1B 2B 3A 4C 5A 6B 7A 8A 9B 10A 11B 12A 13A 14B 15C"
+    },
+    "clifton": {
+      "top_5": [
+        "Responsibility",
+        "Restorative",
+        "Maximizer",
+        "Significance",
+        "Developer"
+      ],
+      "all_scores": {
+        "Responsibility": 3,
+        "Restorative": 3,
+        "Maximizer": 3,
+        "Significance": 3,
+        "Developer": 3,
+        "Arranger": 2,
+        "Belief": 2,
+        "Deliberative": 2,
+        "Discipline": 2,
+        "Activator": 2,
+        "Communication": 2,
+        "Self-Assurance": 2,
+        "Adaptability": 2,
+        "Connectedness": 2,
+        "Achiever": 1,
+        "Consistency": 1,
+        "Focus": 1,
+        "Command": 1,
+        "Competition": 1,
+        "Woo": 1,
+        "Empathy": 0,
+        "Harmony": 0,
+        "Includer": 0,
+        "Individualization": 0,
+        "Positivity": 0,
+        "Relator": 0,
+        "Analytical": 0,
+        "Context": 0,
+        "Futuristic": 0,
+        "Ideation": 0,
+        "Input": 0,
+        "Intellection": 0,
+        "Learner": 0,
+        "Strategic": 0
+      },
+      "dominant_domain": "Executing",
+      "domain_distribution": {
+        "Executing": 2,
+        "Influencing": 2,
+        "Relationship Building": 1,
+        "Strategic Thinking": 0
+      },
+      "raw_answers": "1C 2B 3B 4C 5B 6B 7C 8A 9A 10B 11C 12B 13C 14A 15B 16A 17C 18B 19B 20A"
+    }
+  }
+}

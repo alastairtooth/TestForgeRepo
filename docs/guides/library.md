@@ -22,14 +22,16 @@ library/
 │   │       ├── [slug].engram        # Engram JSON
 │   │       ├── [slug]-headshot.png  # Portrait
 │   │       ├── [slug]-psychometrics.json
-│   │       └── [slug]-user-manual.md
+│   │       ├── [slug]-user-manual.md
+│   │       └── conversations/       # Chat history with this engram
 │   └── real/
 │       └── [slug]/
 │           ├── [slug].engram
 │           ├── [slug]-headshot.png
 │           ├── [slug]-psychometrics.json
-│           └── [slug]-user-manual.md
-├── transcripts/                      # Conversation logs
+│           ├── [slug]-user-manual.md
+│           └── conversations/       # Chat history with this engram
+├── transcripts/                      # Multi-engram conversations only
 └── index.html                        # Web interface
 ```
 
@@ -132,8 +134,7 @@ Or use the deployment skill directly.
 
 5. **Generate headshot (optional):**
    ```bash
-   python3 scripts/generate_headshots.py --single "[slug]" --variants 1
-   ```
+   python3 scripts/generate_headshots.py --single "[slug]"    ```
 
 ### Worked Example: Deploying a New Engram
 
@@ -163,8 +164,7 @@ echo 'james-chen-startup-cto,James Chen,Male,34,Startup CTO,TechVenture Inc,San 
    >> library/engrams/index.csv
 
 # 7. Generate headshot
-python3 scripts/generate_headshots.py --single "james-chen-startup-cto" --variants 1
-```
+python3 scripts/generate_headshots.py --single "james-chen-startup-cto" ```
 
 ## Headshot Generation
 
@@ -177,12 +177,7 @@ python3 scripts/generate_headshots.py --single "james-chen-startup-cto" --varian
 ### Generating a Single Headshot
 
 ```bash
-python3 scripts/generate_headshots.py --single "slug" --variants 1
-```
-
-With variants for review:
-```bash
-python3 scripts/generate_headshots.py --single "slug" --variants 4
+python3 scripts/generate_headshots.py --single "slug"
 ```
 
 ### The Portrait Process
@@ -200,8 +195,7 @@ python3 scripts/generate_headshots.py --single "slug" --variants 4
 ```bash
 # Generate headshot for Vera Montrose
 python3 scripts/generate_headshots.py \
-    --single "vera-montrose-lead-forensic-analyst" \
-    --variants 1
+    --single "vera-montrose-lead-forensic-analyst"
 
 # Output:
 # Loaded description from cache
@@ -227,6 +221,35 @@ Check which engrams are missing headshots:
 ```bash
 bash scripts/audit-headshots.sh
 ```
+
+## Conversation Transcripts
+
+Chat transcripts are organised by engram to support contextual recall.
+
+### Storage Rules
+
+| Transcript Type | Storage Location |
+|-----------------|------------------|
+| Single-engram chat | `library/engrams/[type]/[slug]/conversations/` |
+| Multi-engram conversation | `library/transcripts/` |
+| Dragons Den scenario | `library/transcripts/` |
+| Interview (candidate's folder) | `library/engrams/[type]/[candidate-slug]/conversations/` |
+
+### Saving Transcripts
+
+Use the save script:
+
+```bash
+# Single engram chat - saves to engram's conversations/ folder
+python3 scripts/save-transcript.py --type chat --engram "richard-branson-entrepreneur" --content "..."
+
+# Multi-engram conversation - saves to central transcripts/
+python3 scripts/save-transcript.py --type conversation --engrams "richard-branson" "deborah-meaden" --topic "Business" --content "..."
+```
+
+### Recalling Past Conversations
+
+When chatting with an engram, you can ask it to reference previous conversations. The engram's chat history is stored in its `conversations/` folder and can be read to provide context.
 
 ## Classification Guidelines
 
